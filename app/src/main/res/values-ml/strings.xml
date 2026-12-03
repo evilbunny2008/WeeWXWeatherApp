@@ -10,6 +10,8 @@
 	<string name="battery_warning">മുന്നറിയിപ്പ്: മുകളിലെ ഓപ്‌ഷൻ പ്രവർത്തനക്ഷമമാക്കുന്നത് നിങ്ങളുടെ ബാറ്ററി പതിവിലും വേഗത്തിൽ തീർന്നേക്കാം</string>
 	<string name="bgColour">വിജറ്റ് പശ്ചാത്തല വർണ്ണ പിക്കർ</string>
 	<string name="close">അടയ്ക്കുക</string>
+	<string name="config_link_confirm">ഈ ലിങ്കിൽ നിന്ന് സ്റ്റേഷൻ ക്രമീകരണങ്ങൾ ലോഡ് ചെയ്യണോ?\n\n%1$s\n\nഇത് നിങ്ങളുടെ നിലവിലെ ക്രമീകരണങ്ങൾ മാറ്റിസ്ഥാപിക്കും.</string>
+	<string name="config_link_invalid">ഈ ലിങ്കിൽ സാധുവായ http:// അല്ലെങ്കിൽ https:// ക്രമീകരണ ഫയൽ URL ഇല്ല.</string>
 	<string name="custom2">കസ്റ്റം</string>
 	<string name="custom_setting">ഇഷ്ടാനുസൃത നിറങ്ങൾ</string>
 	<string name="custom_url">ഓപ്ഷണൽ: ഇഷ്‌ടാനുസൃത URL</string>

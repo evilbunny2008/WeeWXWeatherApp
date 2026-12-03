@@ -10,6 +10,8 @@
 	<string name="battery_warning">Ostrzeżenie: włączenie powyższej opcji może spowodować szybsze niż zwykle zużycie baterii</string>
 	<string name="bgColour">Próbnik koloru tła widgetu</string>
 	<string name="close">Zamknij</string>
+	<string name="config_link_confirm">Wczytać ustawienia stacji z tego linku?\n\n%1$s\n\nSpowoduje to zastąpienie bieżących ustawień.</string>
+	<string name="config_link_invalid">Ten link nie zawiera prawidłowego adresu URL pliku ustawień http:// ani https://.</string>
 	<string name="custom2">Niestandardowe</string>
 	<string name="custom_setting">Niestandardowe kolory</string>
 	<string name="custom_url">Opcjonalnie: niestandardowy adres URL</string>

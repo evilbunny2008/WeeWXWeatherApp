@@ -10,6 +10,8 @@
 	<string name="battery_warning">चेतावनी: माथिको विकल्प सक्षम गर्नाले तपाईको ब्याट्री सामान्य भन्दा छिटो निस्कन सक्छ</string>
 	<string name="bgColour">विजेट पृष्ठभूमि रङ चयनकर्ता</string>
 	<string name="close">बन्द गर्नुहोस्</string>
+	<string name="config_link_confirm">यो लिङ्कबाट स्टेसन सेटिङहरू लोड गर्ने?\n\n%1$s\n\nयसले तपाईंका हालका सेटिङहरू प्रतिस्थापन गर्नेछ।</string>
+	<string name="config_link_invalid">यो लिङ्कमा मान्य http:// वा https:// सेटिङ फाइल URL छैन।</string>
 	<string name="custom2">अनुकूलित</string>
 	<string name="custom_setting">अनुकूलन रंगहरू</string>
 	<string name="custom_url">वैकल्पिक: आफू अनुकूल URL</string>

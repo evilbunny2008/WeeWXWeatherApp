@@ -10,6 +10,8 @@
 	<string name="battery_warning">Aviso: ativar a opção acima pode descarregar a bateria mais rápido do que o normal</string>
 	<string name="bgColour">Seletor de cores de fundo do widget</string>
 	<string name="close">Fechar</string>
+	<string name="config_link_confirm">Carregar as configurações da estação a partir deste link?\n\n%1$s\n\nIsto substituirá as suas configurações atuais.</string>
+	<string name="config_link_invalid">Este link não contém um URL http:// ou https:// válido de ficheiro de configurações.</string>
 	<string name="custom2">Personalizado</string>
 	<string name="custom_setting">Cores personalizadas</string>
 	<string name="custom_url">Opcional: URL personalizado</string>

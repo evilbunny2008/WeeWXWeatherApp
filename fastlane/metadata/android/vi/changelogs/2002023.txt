@@ -1,0 +1,1 @@
+• Các trang thời tiết giờ có thể cung cấp liên kết weewx://config?url=… để thiết lập ứng dụng chỉ với một chạm, sau khi bạn xác nhận

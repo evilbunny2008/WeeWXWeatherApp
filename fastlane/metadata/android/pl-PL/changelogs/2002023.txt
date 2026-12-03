@@ -1,0 +1,1 @@
+• Strony pogodowe mogą teraz udostępniać link weewx://config?url=…, który po potwierdzeniu konfiguruje aplikację jednym dotknięciem

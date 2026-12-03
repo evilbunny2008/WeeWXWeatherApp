@@ -10,6 +10,8 @@
 	<string name="battery_warning">Xəbərdarlıq: Yuxarıdakı seçimi aktivləşdirmək batareyanı adi haldan daha sürətli qurtara bilər</string>
 	<string name="bgColour">Widget fon rəng seçicisi</string>
 	<string name="close">Bağla</string>
+	<string name="config_link_confirm">Stansiya parametrləri bu keçiddən yüklənsin?\n\n%1$s\n\nBu, cari parametrlərinizi əvəz edəcək.</string>
+	<string name="config_link_invalid">Bu keçiddə etibarlı http:// və ya https:// parametr faylı URL-i yoxdur.</string>
 	<string name="custom2">Fərdi</string>
 	<string name="custom_setting">Xüsusi rənglər</string>
 	<string name="custom_url">İsteğe bağlı: Xüsusi URL</string>

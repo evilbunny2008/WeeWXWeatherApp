@@ -10,6 +10,8 @@
 	<string name="battery_warning">Waarschuwing: als u de bovenstaande optie inschakelt, kan uw batterij sneller leeglopen dan normaal</string>
 	<string name="bgColour">Achtergrondkleurkiezer voor widgets</string>
 	<string name="close">Sluiten</string>
+	<string name="config_link_confirm">Stationsinstellingen laden via deze link?\n\n%1$s\n\nHiermee worden je huidige instellingen vervangen.</string>
+	<string name="config_link_invalid">Deze link bevat geen geldige http:// of https:// URL van een instellingenbestand.</string>
 	<string name="custom2">Aangepast</string>
 	<string name="custom_setting">Aangepaste kleuren</string>
 	<string name="custom_url">Optioneel: aangepaste URL</string>

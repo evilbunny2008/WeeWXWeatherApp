@@ -10,6 +10,8 @@
 	<string name="battery_warning">Upozorenje: Omogućavanje gornje opcije može isprazniti bateriju brže nego inače</string>
 	<string name="bgColour">Alat za odabir pozadinske boje widgeta</string>
 	<string name="close">Zatvori</string>
+	<string name="config_link_confirm">Učitati postavke stanice s ove poveznice?\n\n%1$s\n\nOvo će zamijeniti vaše trenutne postavke.</string>
+	<string name="config_link_invalid">Ova poveznica ne sadrži valjani http:// ili https:// URL datoteke postavki.</string>
 	<string name="custom2">Prilagođeno</string>
 	<string name="custom_setting">Prilagođene boje</string>
 	<string name="custom_url">Izborno: prilagođeni URL</string>

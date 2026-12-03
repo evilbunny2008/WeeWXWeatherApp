@@ -1219,6 +1219,75 @@ public class MainActivity extends FragmentActivity
 
 		if((boolean)KeyValue.readVar(ENABLE_MQTT, enable_mqtt_default))
 			mqttEnabled = true;
+
+		// A recreate (rotation, theme) replays the original intent, only act on a fresh launch
+		if(savedInstanceState == null)
+			handleConfigLink(getIntent());
+	}
+
+	@Override
+	protected void onNewIntent(@NonNull Intent intent)
+	{
+		super.onNewIntent(intent);
+		setIntent(intent);
+
+		if(hasStarted)
+			handleConfigLink(intent);
+	}
+
+	// Handles weewx://config?url=<settings file URL> links tapped on a web page
+	private void handleConfigLink(Intent intent)
+	{
+		if(intent == null || !Intent.ACTION_VIEW.equals(intent.getAction()))
+			return;
+
+		Uri data = intent.getData();
+		if(data == null || !"weewx".equalsIgnoreCase(data.getScheme()) ||
+		   !"config".equalsIgnoreCase(data.getHost()))
+			return;
+
+		// Consume it so returning to the activity doesn't prompt again
+		intent.setData(null);
+
+		String url = data.getQueryParameter("url");
+		url = url != null ? url.strip() : "";
+		LogMessage("MainActivity.handleConfigLink() url: " + url);
+
+		// The settings file has to be fetched over http(s), mqtt/ws URLs come from inside it
+		if(!url.startsWith("http://") && !url.startsWith("https://"))
+		{
+			new DialogBuilder(this)
+					.setTitle(getAndroidString(R.string.error))
+					.setMessage(getAndroidString(R.string.config_link_invalid))
+					.setPositiveButton(getAndroidString(R.string.ok), null)
+					.create()
+					.show();
+			return;
+		}
+
+		if(!b1.isEnabled())
+		{
+			LogMessage("MainActivity.handleConfigLink() a save is already running, ignoring the link", KeyValue.w);
+			return;
+		}
+
+		// Any web page can fire this link, so never apply it without the user agreeing
+		final String settingsFile = url;
+		new DialogBuilder(this)
+				.setIcon(R.drawable.ic_launcher_fg)
+				.setTitle(getEnglishAndroidString(R.string.app_name))
+				.setMessage(getAndroidString(R.string.config_link_confirm, settingsFile))
+				.setPositiveButton(getAndroidString(R.string.ok), (dialog_interface, i) ->
+				{
+					aboutLayout.setVisibility(View.GONE);
+					settingLayout.setVisibility(View.VISIBLE);
+					mDrawerLayout.openDrawer(GravityCompat.START);
+					settingsURL.setText(settingsFile);
+					b1.performClick();
+				})
+				.setNegativeButton(getAndroidString(R.string.no), null)
+				.create()
+				.show();
 	}
 
 	private void updateSliders(boolean met, float morning, float afternoon)

@@ -1,0 +1,1 @@
+• Hava saytları indi təsdiqinizdən sonra tətbiqi bir toxunuşla quran weewx://config?url=… keçidi təqdim edə bilər

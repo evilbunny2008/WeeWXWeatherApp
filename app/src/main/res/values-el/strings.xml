@@ -10,6 +10,8 @@
 	<string name="battery_warning">Προειδοποίηση: Η ενεργοποίηση της παραπάνω επιλογής μπορεί να εξαντλήσει την μπαταρία σας πιο γρήγορα από το συνηθισμένο</string>
 	<string name="bgColour">Επιλογέας χρώματος φόντου widget</string>
 	<string name="close">Κλείσιμο</string>
+	<string name="config_link_confirm">Φόρτωση των ρυθμίσεων του σταθμού από αυτόν τον σύνδεσμο;\n\n%1$s\n\nΑυτό θα αντικαταστήσει τις τρέχουσες ρυθμίσεις σας.</string>
+	<string name="config_link_invalid">Αυτός ο σύνδεσμος δεν περιέχει έγκυρο URL αρχείου ρυθμίσεων http:// ή https://.</string>
 	<string name="custom2">Προσαρμοσμένο</string>
 	<string name="custom_setting">Προσαρμοσμένα χρώματα</string>
 	<string name="custom_url">Προαιρετικά: Προσαρμοσμένη διεύθυνση URL</string>

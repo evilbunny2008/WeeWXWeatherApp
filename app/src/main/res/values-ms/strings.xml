@@ -10,6 +10,8 @@
 	<string name="battery_warning">Amaran: Mendayakan pilihan di atas boleh menghabiskan bateri anda lebih cepat daripada biasa</string>
 	<string name="bgColour">Pemilih Warna Latar Belakang Widget</string>
 	<string name="close">Tutup</string>
+	<string name="config_link_confirm">Muatkan tetapan stesen daripada pautan ini?\n\n%1$s\n\nIni akan menggantikan tetapan semasa anda.</string>
+	<string name="config_link_invalid">Pautan ini tidak mengandungi URL fail tetapan http:// atau https:// yang sah.</string>
 	<string name="custom2">Tersuai</string>
 	<string name="custom_setting">Warna Tersuai</string>
 	<string name="custom_url">Pilihan: URL Tersuai</string>

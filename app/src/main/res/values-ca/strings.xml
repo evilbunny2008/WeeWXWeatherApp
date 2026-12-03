@@ -10,6 +10,8 @@
 	<string name="battery_warning">Avís: activar l’opció anterior pot esgotar la bateria més ràpidament de l’habitual</string>
 	<string name="bgColour">Selector de color de fons del widget</string>
 	<string name="close">Tanca</string>
+	<string name="config_link_confirm">Voleu carregar la configuració de l\'estació des d\'aquest enllaç?\n\n%1$s\n\nAixò substituirà la vostra configuració actual.</string>
+	<string name="config_link_invalid">Aquest enllaç no conté cap URL vàlid de fitxer de configuració http:// o https://.</string>
 	<string name="custom2">Personalitzat</string>
 	<string name="custom_setting">Colors personalitzats</string>
 	<string name="custom_url">Opcional: URL personalitzat</string>

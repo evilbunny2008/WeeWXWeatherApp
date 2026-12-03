@@ -1,0 +1,1 @@
+• Sites de clima agora podem oferecer um link weewx://config?url=… que configura o app com um toque, após sua confirmação

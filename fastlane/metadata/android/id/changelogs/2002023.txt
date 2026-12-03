@@ -1,0 +1,1 @@
+• Situs cuaca kini dapat menyediakan tautan weewx://config?url=… yang menyiapkan aplikasi dengan sekali ketuk, setelah Anda konfirmasi

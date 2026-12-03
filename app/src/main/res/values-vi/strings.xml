@@ -10,6 +10,8 @@
 	<string name="battery_warning">Cảnh báo: Việc bật tùy chọn trên có thể làm hao pin nhanh hơn bình thường</string>
 	<string name="bgColour">Bộ chọn màu nền của widget</string>
 	<string name="close">Đóng</string>
+	<string name="config_link_confirm">Tải cài đặt trạm từ liên kết này?\n\n%1$s\n\nThao tác này sẽ thay thế cài đặt hiện tại của bạn.</string>
+	<string name="config_link_invalid">Liên kết này không chứa URL tệp cài đặt http:// hoặc https:// hợp lệ.</string>
 	<string name="custom2">Tùy chỉnh</string>
 	<string name="custom_setting">Màu tùy chỉnh</string>
 	<string name="custom_url">Tùy chọn: URL tùy chỉnh</string>

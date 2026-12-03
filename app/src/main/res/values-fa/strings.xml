@@ -10,6 +10,8 @@
 	<string name="battery_warning">هشدار: فعال کردن گزینه بالا ممکن است باتری شما را سریعتر از حد معمول تخلیه کند</string>
 	<string name="bgColour">انتخابگر رنگ پس زمینه ویجت</string>
 	<string name="close">بستن</string>
+	<string name="config_link_confirm">تنظیمات ایستگاه از این پیوند بارگذاری شود؟\n\n%1$s\n\nاین کار تنظیمات فعلی شما را جایگزین می‌کند.</string>
+	<string name="config_link_invalid">این پیوند شامل نشانی URL معتبر http:// یا https:// برای فایل تنظیمات نیست.</string>
 	<string name="custom2">سفارشی</string>
 	<string name="custom_setting">رنگ های سفارشی</string>
 	<string name="custom_url">اختیاری: URL سفارشی</string>

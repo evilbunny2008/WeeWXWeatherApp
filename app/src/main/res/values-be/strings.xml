@@ -10,6 +10,8 @@
 	<string name="battery_warning">Увага: уключэнне гэтага параметра можа разраджаць акумулятар хутчэй, чым звычайна</string>
 	<string name="bgColour">Выбар колеру фону віджэта</string>
 	<string name="close">Закрыць</string>
+	<string name="config_link_confirm">Загрузіць налады станцыі па гэтай спасылцы?\n\n%1$s\n\nГэта заменіць вашы бягучыя налады.</string>
+	<string name="config_link_invalid">Гэтая спасылка не змяшчае сапраўдны URL файла налад http:// або https://.</string>
 	<string name="custom2">Уласны</string>
 	<string name="custom_setting">Уласныя колеры</string>
 	<string name="custom_url">Неабавязкова: уласны URL</string>

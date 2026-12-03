@@ -10,6 +10,8 @@
 	<string name="battery_warning">Анхааруулга: Дээрх сонголтыг идэвхжүүлбэл батерей ердийнхөөс хурдан дуусаж магадгүй</string>
 	<string name="bgColour">Виджетийн дэвсгэр өнгө сонгогч</string>
 	<string name="close">Хаах</string>
+	<string name="config_link_confirm">Станцын тохиргоог энэ холбоосоос ачаалах уу?\n\n%1$s\n\nЭнэ нь таны одоогийн тохиргоог солино.</string>
+	<string name="config_link_invalid">Энэ холбоос хүчинтэй http:// эсвэл https:// тохиргооны файлын URL агуулаагүй байна.</string>
 	<string name="custom2">Захиалгат</string>
 	<string name="custom_setting">Захиалгат өнгө</string>
 	<string name="custom_url">Заавал биш: Захиалгат URL</string>

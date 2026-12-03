@@ -10,6 +10,8 @@
 	<string name="battery_warning">Uyarı: Yukarıdaki seçeneğin etkinleştirilmesi pilinizin normalden daha hızlı tükenmesine neden olabilir</string>
 	<string name="bgColour">Widget Arka Plan Renk Seçici</string>
 	<string name="close">Kapat</string>
+	<string name="config_link_confirm">İstasyon ayarları bu bağlantıdan yüklensin mi?\n\n%1$s\n\nBu, mevcut ayarlarınızın yerini alacak.</string>
+	<string name="config_link_invalid">Bu bağlantı geçerli bir http:// veya https:// ayar dosyası URL\'si içermiyor.</string>
 	<string name="custom2">Özel</string>
 	<string name="custom_setting">Özel Renkler</string>
 	<string name="custom_url">İsteğe bağlı: Özel URL</string>

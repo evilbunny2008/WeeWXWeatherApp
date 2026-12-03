@@ -10,6 +10,8 @@
 	<string name="battery_warning">Peringatan: Mengaktifkan opsi di atas dapat menguras baterai Anda lebih cepat dari biasanya</string>
 	<string name="bgColour">Pemilih Warna Latar Belakang Widget</string>
 	<string name="close">Tutup</string>
+	<string name="config_link_confirm">Muat pengaturan stasiun dari tautan ini?\n\n%1$s\n\nIni akan menggantikan pengaturan Anda saat ini.</string>
+	<string name="config_link_invalid">Tautan ini tidak berisi URL file pengaturan http:// atau https:// yang valid.</string>
 	<string name="custom2">Kustom</string>
 	<string name="custom_setting">Warna Khusus</string>
 	<string name="custom_url">Opsional: URL Khusus</string>

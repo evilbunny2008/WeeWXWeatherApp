@@ -10,6 +10,8 @@
 	<string name="battery_warning">გაფრთხილება: ზემოაღნიშნული პარამეტრის ჩართვამ შესაძლოა თქვენი ბატარეა ჩვეულებრივზე უფრო სწრაფად დაასვენოს</string>
 	<string name="bgColour">ვიჯეტის ფონის ფერის ამომრჩევი</string>
 	<string name="close">დახურვა</string>
+	<string name="config_link_confirm">ჩავტვირთოთ სადგურის პარამეტრები ამ ბმულიდან?\n\n%1$s\n\nეს ჩაანაცვლებს თქვენს მიმდინარე პარამეტრებს.</string>
+	<string name="config_link_invalid">ეს ბმული არ შეიცავს პარამეტრების ფაილის სწორ http:// ან https:// URL-ს.</string>
 	<string name="custom2">მორგებული</string>
 	<string name="custom_setting">მორგებული ფერები</string>
 	<string name="custom_url">სურვილისამებრ: მორგებული URL</string>

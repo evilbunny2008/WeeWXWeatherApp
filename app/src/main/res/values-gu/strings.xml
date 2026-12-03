@@ -10,6 +10,8 @@
 	<string name="battery_warning">ચેતવણી: ઉપરોક્ત વિકલ્પ સક્ષમ કરવાથી તમારી બેટરી સામાન્ય કરતાં વધુ ઝડપથી નીકળી શકે છે</string>
 	<string name="bgColour">વિજેટ પૃષ્ઠભૂમિ રંગ પીકર</string>
 	<string name="close">બંધ કરો</string>
+	<string name="config_link_confirm">આ લિંક પરથી સ્ટેશન સેટિંગ્સ લોડ કરીએ?\n\n%1$s\n\nઆ તમારી હાલની સેટિંગ્સને બદલી નાખશે.</string>
+	<string name="config_link_invalid">આ લિંકમાં માન્ય http:// અથવા https:// સેટિંગ્સ ફાઇલ URL નથી.</string>
 	<string name="custom2">કસ્ટમ</string>
 	<string name="custom_setting">કસ્ટમ રંગો</string>
 	<string name="custom_url">વૈકલ્પિક: કસ્ટમ URL</string>

@@ -10,6 +10,8 @@
 	<string name="battery_warning">Babala: Maaaring mas mabilis maubos ang iyong baterya kaysa karaniwan kapag pinagana ang opsyon sa itaas</string>
 	<string name="bgColour">Pagpili ng Kulay ng Background ng Widget</string>
 	<string name="close">Isara</string>
+	<string name="config_link_confirm">I-load ang mga setting ng istasyon mula sa link na ito?\n\n%1$s\n\nPapalitan nito ang iyong kasalukuyang mga setting.</string>
+	<string name="config_link_invalid">Walang wastong http:// o https:// URL ng settings file ang link na ito.</string>
 	<string name="custom2">Pasadya</string>
 	<string name="custom_setting">Pasadyang Kulay</string>
 	<string name="custom_url">Opsyonal: Pasadyang URL</string>

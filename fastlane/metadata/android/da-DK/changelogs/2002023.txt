@@ -1,0 +1,1 @@
+• Vejrsider kan nu tilbyde et weewx://config?url=…-link, der opsætter appen med ét tryk, efter du har bekræftet

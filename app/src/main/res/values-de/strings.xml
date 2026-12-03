@@ -10,6 +10,8 @@
 	<string name="battery_warning">Warnung: Wenn Sie die obige Option aktivieren, wird Ihr Akku möglicherweise schneller als gewöhnlich entladen</string>
 	<string name="bgColour">Widget-Hintergrundfarbauswahl</string>
 	<string name="close">Schließen</string>
+	<string name="config_link_confirm">Stationseinstellungen über diesen Link laden?\n\n%1$s\n\nDadurch werden Ihre aktuellen Einstellungen ersetzt.</string>
+	<string name="config_link_invalid">Dieser Link enthält keine gültige http://- oder https://-URL zu einer Einstellungsdatei.</string>
 	<string name="custom2">Benutzerdefiniert</string>
 	<string name="custom_setting">Benutzerdefinierte Farben</string>
 	<string name="custom_url">Optional: Benutzerdefinierte URL</string>

@@ -1,0 +1,1 @@
+• Weerwebwerwe kan nou ’n weewx://config?url=…-skakel aanbied wat die toep met een tik opstel, nadat jy bevestig

@@ -10,6 +10,8 @@
 	<string name="battery_warning">Զգուշացում. վերը նշված տարբերակը միացնելը կարող է սովորականից ավելի արագ սպառել ձեր մարտկոցը</string>
 	<string name="bgColour">Վիջեթի ֆոնի գույնի ընտրիչ</string>
 	<string name="close">Փակել</string>
+	<string name="config_link_confirm">Բեռնե՞լ կայանի կարգավորումները այս հղումից։\n\n%1$s\n\nՍա կփոխարինի ձեր ընթացիկ կարգավորումները։</string>
+	<string name="config_link_invalid">Այս հղումը չի պարունակում վավեր http:// կամ https:// կարգավորումների ֆայլի URL։</string>
 	<string name="custom2">Անհատական</string>
 	<string name="custom_setting">Պատվերով Գույներ</string>
 	<string name="custom_url">Լրացուցիչ՝ հատուկ URL</string>

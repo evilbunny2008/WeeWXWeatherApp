@@ -10,6 +10,8 @@
 	<string name="battery_warning">Advarsel: Aktivering av alternativet ovenfor kan tømme batteriet raskere enn vanlig</string>
 	<string name="bgColour">Widget Bakgrunnsfargevelger</string>
 	<string name="close">Lukk</string>
+	<string name="config_link_confirm">Vil du laste inn stasjonsinnstillingene fra denne lenken?\n\n%1$s\n\nDette vil erstatte de nåværende innstillingene dine.</string>
+	<string name="config_link_invalid">Denne lenken inneholder ikke en gyldig http:// eller https:// URL til en innstillingsfil.</string>
 	<string name="custom2">Tilpasset</string>
 	<string name="custom_setting">Egendefinerte farger</string>
 	<string name="custom_url">Valgfritt: Egendefinert nettadresse</string>

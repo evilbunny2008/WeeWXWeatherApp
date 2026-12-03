@@ -10,6 +10,8 @@
 	<string name="battery_warning">Waarskuwing: As jy bogenoemde opsie aanskakel, kan jou battery vinniger as gewoonlik pap raak</string>
 	<string name="bgColour">Kleurkieser vir legstukagtergrond</string>
 	<string name="close">Maak toe</string>
+	<string name="config_link_confirm">Laai die stasie-instellings vanaf hierdie skakel?\n\n%1$s\n\nDit sal jou huidige instellings vervang.</string>
+	<string name="config_link_invalid">Hierdie skakel bevat nie ’n geldige http:// of https:// instellingslêer-URL nie.</string>
 	<string name="custom2">Pasgemaak</string>
 	<string name="custom_setting">Pasgemaakte kleure</string>
 	<string name="custom_url">Opsioneel: Pasgemaakte URL</string>

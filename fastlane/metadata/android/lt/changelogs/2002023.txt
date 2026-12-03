@@ -1,0 +1,1 @@
+• Orų svetainės dabar gali pateikti nuorodą weewx://config?url=…, kuri patvirtinus vienu bakstelėjimu sukonfigūruoja programėlę

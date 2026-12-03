@@ -10,6 +10,8 @@
 	<string name="battery_warning">Предупредување: Овозможувањето на горната опција може да ја испразни батеријата побрзо од вообичаеното</string>
 	<string name="bgColour">Избирач на боја на заднина на виџети</string>
 	<string name="close">Затвори</string>
+	<string name="config_link_confirm">Да се вчитаат поставките на станицата од оваа врска?\n\n%1$s\n\nОва ќе ги замени вашите тековни поставки.</string>
+	<string name="config_link_invalid">Оваа врска не содржи валиден http:// или https:// URL на датотека со поставки.</string>
 	<string name="custom2">Прилагодено</string>
 	<string name="custom_setting">Прилагодени бои</string>
 	<string name="custom_url">Изборно: Прилагодено URL</string>

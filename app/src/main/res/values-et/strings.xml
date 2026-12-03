@@ -10,6 +10,8 @@
 	<string name="battery_warning">Hoiatus. Ülaltoodud valiku lubamine võib aku tavapärasest kiiremini tühjendada</string>
 	<string name="bgColour">Vidina taustavärvi valija</string>
 	<string name="close">Sulge</string>
+	<string name="config_link_confirm">Kas laadida jaama seaded sellelt lingilt?\n\n%1$s\n\nSee asendab teie praegused seaded.</string>
+	<string name="config_link_invalid">See link ei sisalda kehtivat http:// või https:// seadete faili URL-i.</string>
 	<string name="custom2">Kohandatud</string>
 	<string name="custom_setting">Kohandatud värvid</string>
 	<string name="custom_url">Valikuline: kohandatud URL</string>

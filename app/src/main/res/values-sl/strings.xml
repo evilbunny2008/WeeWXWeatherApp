@@ -10,6 +10,8 @@
 	<string name="battery_warning">Opozorilo: Če omogočite zgornjo možnost, se lahko baterija izprazni hitreje kot običajno</string>
 	<string name="bgColour">Izbirnik barv ozadja pripomočka</string>
 	<string name="close">Zapri</string>
+	<string name="config_link_confirm">Želite naložiti nastavitve postaje s te povezave?\n\n%1$s\n\nTo bo nadomestilo vaše trenutne nastavitve.</string>
+	<string name="config_link_invalid">Ta povezava ne vsebuje veljavnega URL-ja datoteke z nastavitvami http:// ali https://.</string>
 	<string name="custom2">Po meri</string>
 	<string name="custom_setting">Barve po meri</string>
 	<string name="custom_url">Izbirno: URL po meri</string>

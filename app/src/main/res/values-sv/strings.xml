@@ -10,6 +10,8 @@
 	<string name="battery_warning">Varning: Aktivering av ovanstående alternativ kan ta ur batteriet snabbare än vanligt</string>
 	<string name="bgColour">Widget bakgrundsfärgväljare</string>
 	<string name="close">Stäng</string>
+	<string name="config_link_confirm">Läsa in stationsinställningarna från den här länken?\n\n%1$s\n\nDetta ersätter dina nuvarande inställningar.</string>
+	<string name="config_link_invalid">Den här länken innehåller ingen giltig http://- eller https://-URL till en inställningsfil.</string>
 	<string name="custom2">Anpassad</string>
 	<string name="custom_setting">Anpassade färger</string>
 	<string name="custom_url">Valfritt: Anpassad webbadress</string>

@@ -39,6 +39,7 @@
 	<activity
 		android:name=".MainActivity"
 		android:exported="true"
+		android:launchMode="singleTask"
 		android:theme="@style/AppTheme.WeeWXApp.Starting"
 		android:windowSoftInputMode="adjustResize|stateHidden">
 		<intent-filter>
@@ -46,6 +47,14 @@
 			<category android:name="android.intent.category.LAUNCHER"/>
 			<!-- Without this the Android TV home screen never lists the app -->
 			<category android:name="android.intent.category.LEANBACK_LAUNCHER"/>
+		</intent-filter>
+		<!-- Setup links from a web page, eg weewx://config?url=https%3A%2F%2Fexample.com%2Fweewx%2Finigo-settings.txt
+		     singleTask above hands them to the running instance via onNewIntent() instead of stacking a second one -->
+		<intent-filter>
+			<action android:name="android.intent.action.VIEW"/>
+			<category android:name="android.intent.category.DEFAULT"/>
+			<category android:name="android.intent.category.BROWSABLE"/>
+			<data android:scheme="weewx" android:host="config"/>
 		</intent-filter>
 	</activity>
 

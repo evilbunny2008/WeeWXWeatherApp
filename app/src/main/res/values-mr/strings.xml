@@ -10,6 +10,8 @@
 	<string name="battery_warning">चेतावणी: वरील पर्याय सक्षम केल्याने तुमची बॅटरी नेहमीपेक्षा वेगाने संपू शकते</string>
 	<string name="bgColour">विजेट पार्श्वभूमी रंग निवडक</string>
 	<string name="close">बंद करा</string>
+	<string name="config_link_confirm">या लिंकवरून स्टेशन सेटिंग्ज लोड करायच्या?\n\n%1$s\n\nयामुळे तुमच्या सध्याच्या सेटिंग्ज बदलल्या जातील.</string>
+	<string name="config_link_invalid">या लिंकमध्ये वैध http:// किंवा https:// सेटिंग्ज फाइल URL नाही.</string>
 	<string name="custom2">सानुकूल</string>
 	<string name="custom_setting">सानुकूल रंग</string>
 	<string name="custom_url">पर्यायी: सानुकूल URL</string>

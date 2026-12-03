@@ -1,0 +1,1 @@
+• Værsider kan nå tilby en weewx://config?url=…-lenke som setter opp appen med ett trykk, etter at du bekrefter

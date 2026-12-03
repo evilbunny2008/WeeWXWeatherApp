@@ -10,6 +10,8 @@
 	<string name="battery_warning">Brīdinājums. Iespējojot iepriekš minēto opciju, akumulators var izlādēties ātrāk nekā parasti</string>
 	<string name="bgColour">Logrīku fona krāsu atlasītājs</string>
 	<string name="close">Aizvērt</string>
+	<string name="config_link_confirm">Ielādēt stacijas iestatījumus no šīs saites?\n\n%1$s\n\nTas aizstās jūsu pašreizējos iestatījumus.</string>
+	<string name="config_link_invalid">Šī saite nesatur derīgu http:// vai https:// iestatījumu faila URL.</string>
 	<string name="custom2">Pielāgots</string>
 	<string name="custom_setting">Pielāgotas krāsas</string>
 	<string name="custom_url">Neobligāti: pielāgots URL</string>

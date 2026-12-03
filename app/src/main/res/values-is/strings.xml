@@ -10,6 +10,8 @@
 	<string name="battery_warning">Viðvörun: Ef kveikt er á valkostinum hér að ofan getur rafhlaðan tæmst hraðar en venjulega</string>
 	<string name="bgColour">Litaval fyrir bakgrunn græju</string>
 	<string name="close">Loka</string>
+	<string name="config_link_confirm">Hlaða stillingum stöðvarinnar af þessum tengli?\n\n%1$s\n\nÞetta mun skipta út núverandi stillingum þínum.</string>
+	<string name="config_link_invalid">Þessi tengill inniheldur ekki gilda http:// eða https:// slóð á stillingaskrá.</string>
 	<string name="custom2">Sérsniðið</string>
 	<string name="custom_setting">Sérsniðnir litir</string>
 	<string name="custom_url">Valfrjálst: Sérsniðin vefslóð</string>

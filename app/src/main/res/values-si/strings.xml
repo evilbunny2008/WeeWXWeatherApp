@@ -10,6 +10,8 @@
 	<string name="battery_warning">අවවාදයයි: ඉහත විකල්පය සක්‍රීය කිරීමෙන් ඔබේ බැටරිය සාමාන්‍යයට වඩා ඉක්මනින් බැස යා හැක</string>
 	<string name="bgColour">විජට් පසුබිම් වර්ණ තෝරනය</string>
 	<string name="close">වසන්න</string>
+	<string name="config_link_confirm">මෙම සබැඳියෙන් ස්ථාන සැකසුම් පූරණය කරන්නද?\n\n%1$s\n\nමෙය ඔබගේ වත්මන් සැකසුම් ප්‍රතිස්ථාපනය කරනු ඇත.</string>
+	<string name="config_link_invalid">මෙම සබැඳියේ වලංගු http:// හෝ https:// සැකසුම් ගොනු URL එකක් නොමැත.</string>
 	<string name="custom2">අභිරුචි</string>
 	<string name="custom_setting">අභිරුචි වර්ණ</string>
 	<string name="custom_url">විකල්ප: අභිරුචි URL</string>

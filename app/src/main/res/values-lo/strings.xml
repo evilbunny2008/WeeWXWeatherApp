@@ -10,6 +10,8 @@
 	<string name="battery_warning">ຄຳເຕືອນ: ການເປີດໃຊ້ຕົວເລືອກຂ້າງເທິງອາດເຮັດໃຫ້ແບັດເຕີຣີໝົດໄວກວ່າປົກກະຕິ</string>
 	<string name="bgColour">ຕົວເລືອກສີພື້ນຫຼັງວິດເຈັດ</string>
 	<string name="close">ປິດ</string>
+	<string name="config_link_confirm">ໂຫຼດການຕັ້ງຄ່າສະຖານີຈາກລິ້ງນີ້ບໍ?\n\n%1$s\n\nອັນນີ້ຈະແທນທີ່ການຕັ້ງຄ່າປັດຈຸບັນຂອງທ່ານ.</string>
+	<string name="config_link_invalid">ລິ້ງນີ້ບໍ່ມີ URL ໄຟລ໌ການຕັ້ງຄ່າ http:// ຫຼື https:// ທີ່ຖືກຕ້ອງ.</string>
 	<string name="custom2">ກຳນົດເອງ</string>
 	<string name="custom_setting">ສີກຳນົດເອງ</string>
 	<string name="custom_url">ທາງເລືອກ: URL ກຳນົດເອງ</string>

@@ -1,0 +1,1 @@
+• Laikapstākļu vietnes tagad var piedāvāt saiti weewx://config?url=…, kas pēc apstiprināšanas iestata lietotni ar vienu pieskārienu

@@ -1,0 +1,1 @@
+• Meteorologické weby teraz môžu ponúknuť odkaz weewx://config?url=…, ktorý po potvrdení nastaví aplikáciu jedným ťuknutím

@@ -1,0 +1,1 @@
+• Faqet e motit tani mund të ofrojnë një lidhje weewx://config?url=… që e konfiguron aplikacionin me një prekje, pasi të konfirmoni

@@ -10,6 +10,8 @@
 	<string name="battery_warning">Įspėjimas: įjungus pirmiau nurodytą parinktį, baterija gali išeikvoti greičiau nei įprastai</string>
 	<string name="bgColour">Valdiklio fono spalvos parinkiklis</string>
 	<string name="close">Uždaryti</string>
+	<string name="config_link_confirm">Įkelti stoties nustatymus iš šios nuorodos?\n\n%1$s\n\nTai pakeis jūsų dabartinius nustatymus.</string>
+	<string name="config_link_invalid">Šioje nuorodoje nėra tinkamo http:// arba https:// nustatymų failo URL.</string>
 	<string name="custom2">Pasirinktinis</string>
 	<string name="custom_setting">Individualios spalvos</string>
 	<string name="custom_url">Pasirenkama: tinkintas URL</string>

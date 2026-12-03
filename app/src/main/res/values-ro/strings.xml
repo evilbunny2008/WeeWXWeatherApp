@@ -10,6 +10,8 @@
 	<string name="battery_warning">Avertisment: activarea opțiunii de mai sus vă poate descărca bateria mai repede decât de obicei</string>
 	<string name="bgColour">Selector de culori de fundal widget</string>
 	<string name="close">Închide</string>
+	<string name="config_link_confirm">Încărcați setările stației din acest link?\n\n%1$s\n\nAceasta va înlocui setările dvs. actuale.</string>
+	<string name="config_link_invalid">Acest link nu conține un URL http:// sau https:// valid al unui fișier de setări.</string>
 	<string name="custom2">Personalizat</string>
 	<string name="custom_setting">Culori personalizate</string>
 	<string name="custom_url">Opțional: URL personalizată</string>

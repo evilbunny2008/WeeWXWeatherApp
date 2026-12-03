@@ -11,6 +11,8 @@
 	<string name="battery_warning">Warning: Enabling the above option may drain your battery faster than usual</string>
 	<string name="bgColour">Widget Background Colour Picker</string>
 	<string name="close">Close</string>
+	<string name="config_link_confirm">Load the station settings from this link?\n\n%1$s\n\nThis will replace your current settings.</string>
+	<string name="config_link_invalid">This link does not contain a valid http:// or https:// settings file URL.</string>
 	<string name="custom2">Custom</string>
 	<string name="custom_setting">Custom Colours</string>
 	<string name="custom_url">Optional: Custom URL</string>

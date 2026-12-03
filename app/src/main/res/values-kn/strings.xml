@@ -10,6 +10,8 @@
 	<string name="battery_warning">ಎಚ್ಚರಿಕೆ: ಮೇಲಿನ ಆಯ್ಕೆಯನ್ನು ಸಕ್ರಿಯಗೊಳಿಸುವುದರಿಂದ ನಿಮ್ಮ ಬ್ಯಾಟರಿಯು ಸಾಮಾನ್ಯಕ್ಕಿಂತ ವೇಗವಾಗಿ ಖಾಲಿಯಾಗಬಹುದು</string>
 	<string name="bgColour">ವಿಜೆಟ್ ಹಿನ್ನೆಲೆ ಬಣ್ಣ ಪಿಕ್ಕರ್</string>
 	<string name="close">ಮುಚ್ಚಿ</string>
+	<string name="config_link_confirm">ಈ ಲಿಂಕ್‌ನಿಂದ ಸ್ಟೇಷನ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಲೋಡ್ ಮಾಡಬೇಕೆ?\n\n%1$s\n\nಇದು ನಿಮ್ಮ ಪ್ರಸ್ತುತ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಬದಲಾಯಿಸುತ್ತದೆ.</string>
+	<string name="config_link_invalid">ಈ ಲಿಂಕ್‌ನಲ್ಲಿ ಮಾನ್ಯವಾದ http:// ಅಥವಾ https:// ಸೆಟ್ಟಿಂಗ್‌ಗಳ ಫೈಲ್ URL ಇಲ್ಲ.</string>
 	<string name="custom2">ಕಸ್ಟಮ್</string>
 	<string name="custom_setting">ಕಸ್ಟಮ್ ಬಣ್ಣಗಳು</string>
 	<string name="custom_url">ಐಚ್ಛಿಕ: ಕಸ್ಟಮ್ URL</string>

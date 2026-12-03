@@ -10,6 +10,8 @@
 	<string name="battery_warning">Figyelmeztetés: A fenti opció engedélyezése a szokásosnál gyorsabban lemerítheti az akkumulátort</string>
 	<string name="bgColour">Widget háttérszínválasztó</string>
 	<string name="close">Bezárás</string>
+	<string name="config_link_confirm">Betölti az állomás beállításait erről a hivatkozásról?\n\n%1$s\n\nEz felülírja a jelenlegi beállításait.</string>
+	<string name="config_link_invalid">Ez a hivatkozás nem tartalmaz érvényes http:// vagy https:// beállításfájl-URL-t.</string>
 	<string name="custom2">Egyéni</string>
 	<string name="custom_setting">Egyedi színek</string>
 	<string name="custom_url">Nem kötelező: Egyéni URL</string>

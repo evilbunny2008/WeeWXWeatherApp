@@ -10,6 +10,8 @@
 	<string name="battery_warning">انتباہ: مذکورہ بالا آپشن کو چالو کرنے سے آپ کی بیٹری معمول سے زیادہ تیزی سے ختم ہوسکتی ہے</string>
 	<string name="bgColour">ویجیٹ پس منظر کا رنگ چننے والا</string>
 	<string name="close">بند کریں</string>
+	<string name="config_link_confirm">کیا اس لنک سے اسٹیشن کی ترتیبات لوڈ کی جائیں؟\n\n%1$s\n\nیہ آپ کی موجودہ ترتیبات کو بدل دے گا۔</string>
+	<string name="config_link_invalid">اس لنک میں کوئی درست http:// یا https:// ترتیبات فائل URL نہیں ہے۔</string>
 	<string name="custom2">حسب ضرورت</string>
 	<string name="custom_setting">کسٹم رنگ</string>
 	<string name="custom_url">اختیاری: کسٹم یو آر ایل</string>

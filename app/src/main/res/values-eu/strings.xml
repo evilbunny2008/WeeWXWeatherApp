@@ -10,6 +10,8 @@
 	<string name="battery_warning">Abisua: goiko aukera gaituz gero, baliteke bateria ohi baino azkarrago agortzea</string>
 	<string name="bgColour">Widgetaren atzeko planoko kolore-hautatzailea</string>
 	<string name="close">Itxi</string>
+	<string name="config_link_confirm">Estazioaren ezarpenak esteka honetatik kargatu?\n\n%1$s\n\nHonek zure uneko ezarpenak ordeztuko ditu.</string>
+	<string name="config_link_invalid">Esteka honek ez du ezarpen-fitxategi baten http:// edo https:// URL baliozkorik.</string>
 	<string name="custom2">Pertsonalizatua</string>
 	<string name="custom_setting">Kolore pertsonalizatuak</string>
 	<string name="custom_url">Aukerakoa: URL pertsonalizatua</string>

@@ -10,6 +10,8 @@
 	<string name="battery_warning">Attenziun: Sche Vus activais l’opziun survart, po la battaria sa svidar pli svelt che normal</string>
 	<string name="bgColour">Tscherna da la colur dal fund dal widget</string>
 	<string name="close">Serrar</string>
+	<string name="config_link_confirm">Chargiar ils parameters da la staziun da questa colliaziun?\n\n%1$s\n\nQuai vegn a remplazzar Voss parameters actuals.</string>
+	<string name="config_link_invalid">Questa colliaziun na cuntegna nagin URL valid http:// u https:// d\'ina datoteca da parameters.</string>
 	<string name="custom2">Persunalisà</string>
 	<string name="custom_setting">Colurs persunalisadas</string>
 	<string name="custom_url">Facultativ: URL persunalisà</string>

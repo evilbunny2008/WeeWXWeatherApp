@@ -1,0 +1,1 @@
+• Vädersajter kan nu erbjuda en weewx://config?url=…-länk som konfigurerar appen med ett tryck, efter att du bekräftat

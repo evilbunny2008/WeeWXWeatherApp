@@ -1,0 +1,1 @@
+• Maaari na ngayong mag-alok ang mga weather site ng weewx://config?url=… na link na nagse-set up ng app sa isang tap, pagkatapos mong kumpirmahin

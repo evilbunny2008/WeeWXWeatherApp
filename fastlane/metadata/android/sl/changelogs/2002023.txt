@@ -1,0 +1,1 @@
+• Vremenske strani lahko zdaj ponudijo povezavo weewx://config?url=…, ki po vaši potrditvi nastavi aplikacijo z enim dotikom

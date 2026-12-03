@@ -10,6 +10,8 @@
 	<string name="battery_warning">ማስጠንቀቂያ፦ ከላይ ያለውን አማራጭ ማንቃት ባትሪዎን ከወትሮው በበለጠ ፍጥነት ሊጨርስ ይችላል</string>
 	<string name="bgColour">የምግብር ዳራ ቀለም መምረጫ</string>
 	<string name="close">ዝጋ</string>
+	<string name="config_link_confirm">የጣቢያ ቅንብሮችን ከዚህ አገናኝ ይጫኑ?\n\n%1$s\n\nይህ የአሁኑን ቅንብሮችዎን ይተካል።</string>
+	<string name="config_link_invalid">ይህ አገናኝ ትክክለኛ http:// ወይም https:// የቅንብሮች ፋይል URL አልያዘም።</string>
 	<string name="custom2">ብጁ</string>
 	<string name="custom_setting">ብጁ ቀለሞች</string>
 	<string name="custom_url">አማራጭ፦ ብጁ URL</string>

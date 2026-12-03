@@ -1,0 +1,1 @@
+• Veðursíður geta nú boðið upp á weewx://config?url=… tengil sem setur appið upp með einni snertingu, eftir að þú staðfestir

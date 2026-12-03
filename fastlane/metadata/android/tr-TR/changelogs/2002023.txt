@@ -1,0 +1,1 @@
+• Hava durumu siteleri artık onayınızdan sonra uygulamayı tek dokunuşla kuran bir weewx://config?url=… bağlantısı sunabilir

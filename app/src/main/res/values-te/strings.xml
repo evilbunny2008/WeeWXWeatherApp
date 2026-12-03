@@ -10,6 +10,8 @@
 	<string name="battery_warning">హెచ్చరిక: పై ఎంపికను ప్రారంభించడం వలన మీ బ్యాటరీ సాధారణం కంటే వేగంగా డ్రెయిన్ కావచ్చు</string>
 	<string name="bgColour">విడ్జెట్ బ్యాక్‌గ్రౌండ్ కలర్ పిక్కర్</string>
 	<string name="close">మూసివేయండి</string>
+	<string name="config_link_confirm">ఈ లింక్ నుండి స్టేషన్ సెట్టింగ్‌లను లోడ్ చేయాలా?\n\n%1$s\n\nఇది మీ ప్రస్తుత సెట్టింగ్‌లను భర్తీ చేస్తుంది.</string>
+	<string name="config_link_invalid">ఈ లింక్‌లో చెల్లుబాటు అయ్యే http:// లేదా https:// సెట్టింగ్‌ల ఫైల్ URL లేదు.</string>
 	<string name="custom2">కస్టమ్</string>
 	<string name="custom_setting">అనుకూల రంగులు</string>
 	<string name="custom_url">ఐచ్ఛికం: అనుకూల URL</string>

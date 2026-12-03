@@ -10,6 +10,8 @@
 	<string name="battery_warning">אזהרה: הפעלת האפשרות שלמעלה עלולה לרוקן את הסוללה מהר מהרגיל</string>
 	<string name="bgColour">בחירת צבע הרקע של הווידג׳ט</string>
 	<string name="close">סגירה</string>
+	<string name="config_link_confirm">לטעון את הגדרות התחנה מהקישור הזה?\n\n%1$s\n\nפעולה זו תחליף את ההגדרות הנוכחיות שלך.</string>
+	<string name="config_link_invalid">הקישור הזה אינו מכיל כתובת URL תקינה של קובץ הגדרות ב-http:// או https://.</string>
 	<string name="custom2">מותאם אישית</string>
 	<string name="custom_setting">צבעים מותאמים אישית</string>
 	<string name="custom_url">אופציונלי: כתובת URL מותאמת אישית</string>

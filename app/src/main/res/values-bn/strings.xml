@@ -10,6 +10,8 @@
 	<string name="battery_warning">সতর্কতা: উপরের বিকল্পটি সক্ষম করলে আপনার ব্যাটারি স্বাভাবিকের চেয়ে দ্রুত নিষ্কাশন হতে পারে</string>
 	<string name="bgColour">উইজেট ব্যাকগ্রাউন্ড কালার পিকার</string>
 	<string name="close">বন্ধ করুন</string>
+	<string name="config_link_confirm">এই লিঙ্ক থেকে স্টেশনের সেটিংস লোড করবেন?\n\n%1$s\n\nএটি আপনার বর্তমান সেটিংস প্রতিস্থাপন করবে।</string>
+	<string name="config_link_invalid">এই লিঙ্কে কোনো বৈধ http:// বা https:// সেটিংস ফাইলের URL নেই।</string>
 	<string name="custom2">কাস্টম</string>
 	<string name="custom_setting">কাস্টম রং</string>
 	<string name="custom_url">ঐচ্ছিক: কাস্টম URL</string>

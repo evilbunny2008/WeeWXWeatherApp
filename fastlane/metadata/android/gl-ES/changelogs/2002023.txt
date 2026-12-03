@@ -1,0 +1,1 @@
+• Os sitios meteorolóxicos agora poden ofrecer unha ligazón weewx://config?url=… que configura a app cun toque, despois de confirmalo

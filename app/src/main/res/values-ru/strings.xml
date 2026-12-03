@@ -10,6 +10,8 @@
 	<string name="battery_warning">Предупреждение: включение вышеуказанной опции может привести к разрядке аккумулятора быстрее, чем обычно</string>
 	<string name="bgColour">Выбор цвета фона виджета</string>
 	<string name="close">Закрыть</string>
+	<string name="config_link_confirm">Загрузить настройки станции по этой ссылке?\n\n%1$s\n\nЭто заменит ваши текущие настройки.</string>
+	<string name="config_link_invalid">Эта ссылка не содержит действительный URL файла настроек http:// или https://.</string>
 	<string name="custom2">Пользовательское</string>
 	<string name="custom_setting">Пользовательские цвета</string>
 	<string name="custom_url">Необязательно: собственный URL-адрес</string>

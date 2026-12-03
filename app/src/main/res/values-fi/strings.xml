@@ -10,6 +10,8 @@
 	<string name="battery_warning">Varoitus: Yllä olevan vaihtoehdon ottaminen käyttöön voi tyhjentää akun normaalia nopeammin</string>
 	<string name="bgColour">Widgetin taustavärin valitsin</string>
 	<string name="close">Sulje</string>
+	<string name="config_link_confirm">Ladataanko aseman asetukset tästä linkistä?\n\n%1$s\n\nTämä korvaa nykyiset asetuksesi.</string>
+	<string name="config_link_invalid">Tämä linkki ei sisällä kelvollista http://- tai https://-asetustiedoston URL-osoitetta.</string>
 	<string name="custom2">Mukautettu</string>
 	<string name="custom_setting">Mukautetut värit</string>
 	<string name="custom_url">Valinnainen: Muokattu URL-osoite</string>

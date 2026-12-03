@@ -10,6 +10,8 @@
 	<string name="battery_warning">ការព្រមាន៖ ការបើកជម្រើសខាងលើអាចធ្វើឱ្យថ្មរបស់អ្នកអស់លឿនជាងធម្មតា</string>
 	<string name="bgColour">ឧបករណ៍ជ្រើសពណ៌ផ្ទៃខាងក្រោយវិដជិត</string>
 	<string name="close">បិទ</string>
+	<string name="config_link_confirm">ផ្ទុកការកំណត់ស្ថានីយពីតំណនេះឬ?\n\n%1$s\n\nវានឹងជំនួសការកំណត់បច្ចុប្បន្នរបស់អ្នក។</string>
+	<string name="config_link_invalid">តំណនេះមិនមាន URL ឯកសារការកំណត់ http:// ឬ https:// ដែលត្រឹមត្រូវទេ។</string>
 	<string name="custom2">ផ្ទាល់ខ្លួន</string>
 	<string name="custom_setting">ពណ៌ផ្ទាល់ខ្លួន</string>
 	<string name="custom_url">ស្រេចចិត្ត៖ URL ផ្ទាល់ខ្លួន</string>

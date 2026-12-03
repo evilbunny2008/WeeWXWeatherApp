@@ -10,6 +10,8 @@
 	<string name="battery_warning">ISEXWAYISO: Ukunika amandla i-Over Option kungadonsa ibhethri lakho ngokushesha kunokujwayelekile</string>
 	<string name="bgColour">Umbala we-Widget wangemuva wangemuva</string>
 	<string name="close">Vala</string>
+	<string name="config_link_confirm">Layisha izilungiselelo zesiteshi kusuka kulesi sixhumanisi?\n\n%1$s\n\nLokhu kuzongena esikhundleni sezilungiselelo zakho zamanje.</string>
+	<string name="config_link_invalid">Lesi sixhumanisi asiqukethe i-URL evumelekile ye-http:// noma ye-https:// yefayela lezilungiselelo.</string>
 	<string name="custom2">Ngokwezifiso</string>
 	<string name="custom_setting">Imibala yangokwezifiso</string>
 	<string name="custom_url">Ongakukhetha: Url wangokwezifiso</string>

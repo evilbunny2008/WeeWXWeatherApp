@@ -1,0 +1,1 @@
+• Vremenske stranice sada mogu ponuditi poveznicu weewx://config?url=… koja nakon potvrde postavlja aplikaciju jednim dodirom

@@ -10,6 +10,8 @@
 	<string name="battery_warning">သတိပေးချက် - အထက်ဖော်ပြပါရွေးချယ်မှုကိုပုံမှန်ထက်သင့်ဘက်ထရီကိုမြန်မြန်ဆန်ဆန်လျော့နည်းစေနိုင်သည်</string>
 	<string name="bgColour">ဝစ်ဂျက်နောက်ခံအရောင်ရွေးသူ</string>
 	<string name="close">ပိတ်ရန်</string>
+	<string name="config_link_confirm">ဤလင့်ခ်မှ စခန်းဆက်တင်များကို ဖွင့်မလား။\n\n%1$s\n\n၎င်းသည် သင့်လက်ရှိဆက်တင်များကို အစားထိုးပါမည်။</string>
+	<string name="config_link_invalid">ဤလင့်ခ်တွင် မှန်ကန်သော http:// သို့မဟုတ် https:// ဆက်တင်ဖိုင် URL မပါဝင်ပါ။</string>
 	<string name="custom2">စိတ်ကြိုက်</string>
 	<string name="custom_setting">စိတ်ကြိုက်အရောင်များ</string>
 	<string name="custom_url">ရွေးချယ်နိုင်သည်- စိတ်ကြိုက် URL</string>

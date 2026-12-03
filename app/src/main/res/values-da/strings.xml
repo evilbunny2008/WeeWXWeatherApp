@@ -10,6 +10,8 @@
 	<string name="battery_warning">Advarsel: Aktivering af ovenstående mulighed kan aflade dit batteri hurtigere end normalt</string>
 	<string name="bgColour">Widget Baggrundsfarvevælger</string>
 	<string name="close">Luk</string>
+	<string name="config_link_confirm">Indlæs stationsindstillingerne fra dette link?\n\n%1$s\n\nDette vil erstatte dine nuværende indstillinger.</string>
+	<string name="config_link_invalid">Dette link indeholder ikke en gyldig http:// eller https:// URL til en indstillingsfil.</string>
 	<string name="custom2">Tilpasset</string>
 	<string name="custom_setting">Brugerdefinerede farver</string>
 	<string name="custom_url">Valgfrit: Tilpasset webadresse</string>

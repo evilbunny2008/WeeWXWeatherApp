@@ -10,6 +10,8 @@
 	<string name="battery_warning">Попередження: увімкнення вищезазначеної опції може розряджати акумулятор швидше, ніж зазвичай</string>
 	<string name="bgColour">Вибір кольору фону віджета</string>
 	<string name="close">Закрити</string>
+	<string name="config_link_confirm">Завантажити налаштування станції за цим посиланням?\n\n%1$s\n\nЦе замінить ваші поточні налаштування.</string>
+	<string name="config_link_invalid">Це посилання не містить дійсної URL-адреси файлу налаштувань http:// або https://.</string>
 	<string name="custom2">Користувацьке</string>
 	<string name="custom_setting">Спеціальні кольори</string>
 	<string name="custom_url">Необов’язково: спеціальна URL-адреса</string>

@@ -10,6 +10,8 @@
 	<string name="battery_warning">Onyo: kuwezesha chaguo hapo juu kunaweza kufuta betri yako haraka kuliko kawaida</string>
 	<string name="bgColour">Kijitabu cha rangi ya msingi wa widget</string>
 	<string name="close">Funga</string>
+	<string name="config_link_confirm">Ungependa kupakia mipangilio ya kituo kutoka kiungo hiki?\n\n%1$s\n\nHii itachukua nafasi ya mipangilio yako ya sasa.</string>
+	<string name="config_link_invalid">Kiungo hiki hakina URL halali ya faili ya mipangilio ya http:// au https://.</string>
 	<string name="custom2">Maalum</string>
 	<string name="custom_setting">Rangi za kawaida</string>
 	<string name="custom_url">Hiari: URL ya kawaida</string>

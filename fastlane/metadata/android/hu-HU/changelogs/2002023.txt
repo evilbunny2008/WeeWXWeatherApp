@@ -1,0 +1,1 @@
+• Az időjárás-oldalak mostantól kínálhatnak weewx://config?url=… hivatkozást, amely megerősítés után egy koppintással beállítja az alkalmazást

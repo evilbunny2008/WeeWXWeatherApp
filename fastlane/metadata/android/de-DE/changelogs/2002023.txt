@@ -1,0 +1,1 @@
+• Wetterseiten können jetzt einen weewx://config?url=…-Link anbieten, der die App nach Ihrer Bestätigung mit einem Tippen einrichtet

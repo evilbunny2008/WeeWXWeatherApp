@@ -10,6 +10,8 @@
 	<string name="battery_warning">Предупреждение: Активирането на горната опция може да изтощи батерията ви по-бързо от обикновено</string>
 	<string name="bgColour">Инструмент за избор на фонов цвят на джаджа</string>
 	<string name="close">Затвори</string>
+	<string name="config_link_confirm">Да се заредят ли настройките на станцията от тази връзка?\n\n%1$s\n\nТова ще замени текущите ви настройки.</string>
+	<string name="config_link_invalid">Тази връзка не съдържа валиден http:// или https:// URL адрес на файл с настройки.</string>
 	<string name="custom2">Персонализирано</string>
 	<string name="custom_setting">Персонализирани цветове</string>
 	<string name="custom_url">По избор: Персонализиран URL адрес</string>

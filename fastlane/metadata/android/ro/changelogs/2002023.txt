@@ -1,0 +1,1 @@
+• Site-urile meteo pot oferi acum un link weewx://config?url=… care configurează aplicația cu o atingere, după confirmare

@@ -10,6 +10,8 @@
 	<string name="battery_warning">تحذير: قد يؤدي تمكين الخيار أعلاه إلى استنزاف البطارية بشكل أسرع من المعتاد</string>
 	<string name="bgColour">القطعة لون الخلفية المنتقى</string>
 	<string name="close">إغلاق</string>
+	<string name="config_link_confirm">هل تريد تحميل إعدادات المحطة من هذا الرابط؟\n\n%1$s\n\nسيؤدي هذا إلى استبدال إعداداتك الحالية.</string>
+	<string name="config_link_invalid">لا يحتوي هذا الرابط على عنوان URL صالح لملف إعدادات http:// أو https://.</string>
 	<string name="custom2">مخصص</string>
 	<string name="custom_setting">ألوان مخصصة</string>
 	<string name="custom_url">اختياري: عنوان URL مخصص</string>

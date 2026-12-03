@@ -10,6 +10,8 @@
 	<string name="battery_warning">Upozornění: Povolení výše uvedené možnosti může vybíjet baterii rychleji než obvykle</string>
 	<string name="bgColour">Widget pro výběr barvy pozadí</string>
 	<string name="close">Zavřít</string>
+	<string name="config_link_confirm">Načíst nastavení stanice z tohoto odkazu?\n\n%1$s\n\nTím nahradíte své aktuální nastavení.</string>
+	<string name="config_link_invalid">Tento odkaz neobsahuje platnou adresu URL souboru nastavení http:// ani https://.</string>
 	<string name="custom2">Vlastní</string>
 	<string name="custom_setting">Vlastní barvy</string>
 	<string name="custom_url">Volitelné: Vlastní adresa URL</string>

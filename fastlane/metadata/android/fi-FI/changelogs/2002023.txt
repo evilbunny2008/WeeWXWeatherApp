@@ -1,0 +1,1 @@
+• Sääsivustot voivat nyt tarjota weewx://config?url=…-linkin, joka määrittää sovelluksen yhdellä napautuksella vahvistuksesi jälkeen

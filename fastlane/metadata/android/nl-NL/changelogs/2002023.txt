@@ -1,0 +1,1 @@
+• Weersites kunnen nu een weewx://config?url=…-link aanbieden die de app na je bevestiging met één tik instelt

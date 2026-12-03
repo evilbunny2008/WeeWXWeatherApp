@@ -10,6 +10,8 @@
 	<string name="battery_warning">警告：啟用上述選項可能會比平時更快地耗盡電池電量</string>
 	<string name="bgColour">小部件背景顏色選擇器</string>
 	<string name="close">關閉</string>
+	<string name="config_link_confirm">要从此链接加载气象站设置吗？\n\n%1$s\n\n这将替换您当前的设置。</string>
+	<string name="config_link_invalid">此链接不包含有效的 http:// 或 https:// 设置文件 URL。</string>
 	<string name="custom2">自訂</string>
 	<string name="custom_setting">定制顏色</string>
 	<string name="custom_url">可選：自定義 URL</string>

@@ -10,6 +10,8 @@
 	<string name="battery_warning">Paralajmërim: Aktivizimi i opsionit të mësipërm mund ta shkarkojë baterinë tuaj më shpejt se zakonisht</string>
 	<string name="bgColour">Zgjedhësi i ngjyrës së sfondit të miniaplikacionit</string>
 	<string name="close">Mbyll</string>
+	<string name="config_link_confirm">Të ngarkohen cilësimet e stacionit nga kjo lidhje?\n\n%1$s\n\nKjo do të zëvendësojë cilësimet tuaja aktuale.</string>
+	<string name="config_link_invalid">Kjo lidhje nuk përmban një URL të vlefshëm http:// ose https:// të skedarit të cilësimeve.</string>
 	<string name="custom2">I personalizuar</string>
 	<string name="custom_setting">Ngjyrat e personalizuara</string>
 	<string name="custom_url">Opsionale: URL e personalizuar</string>

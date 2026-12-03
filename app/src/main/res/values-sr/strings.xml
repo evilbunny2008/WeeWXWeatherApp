@@ -10,6 +10,8 @@
 	<string name="battery_warning">Упозорење: Омогућавање горње опције може да испразни батерију брже него иначе</string>
 	<string name="bgColour">Бирач боја позадине виџета</string>
 	<string name="close">Затвори</string>
+	<string name="config_link_confirm">Учитати подешавања станице са ове везе?\n\n%1$s\n\nОво ће заменити ваша тренутна подешавања.</string>
+	<string name="config_link_invalid">Ова веза не садржи важећи http:// или https:// URL датотеке подешавања.</string>
 	<string name="custom2">Прилагођено</string>
 	<string name="custom_setting">Цустом Цолорс</string>
 	<string name="custom_url">Опционално: прилагођени УРЛ</string>

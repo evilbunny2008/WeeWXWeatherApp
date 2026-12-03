@@ -1,0 +1,1 @@
+• Laman cuaca kini boleh menawarkan pautan weewx://config?url=… yang menyediakan apl dengan satu ketikan, selepas anda mengesahkan

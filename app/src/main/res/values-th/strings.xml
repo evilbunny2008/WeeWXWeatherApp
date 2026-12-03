@@ -10,6 +10,8 @@
 	<string name="battery_warning">คำเตือน: การเปิดใช้งานตัวเลือกข้างต้นอาจทำให้แบตเตอรี่หมดเร็วกว่าปกติ</string>
 	<string name="bgColour">เครื่องมือเลือกสีพื้นหลังวิดเจ็ต</string>
 	<string name="close">ปิด</string>
+	<string name="config_link_confirm">โหลดการตั้งค่าสถานีจากลิงก์นี้หรือไม่\n\n%1$s\n\nการดำเนินการนี้จะแทนที่การตั้งค่าปัจจุบันของคุณ</string>
+	<string name="config_link_invalid">ลิงก์นี้ไม่มี URL ไฟล์การตั้งค่า http:// หรือ https:// ที่ถูกต้อง</string>
 	<string name="custom2">กำหนดเอง</string>
 	<string name="custom_setting">สีที่กำหนดเอง</string>
 	<string name="custom_url">ทางเลือก: URL ที่กำหนดเอง</string>

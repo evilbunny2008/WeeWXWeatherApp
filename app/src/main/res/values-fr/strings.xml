@@ -10,6 +10,8 @@
 	<string name="battery_warning">Attention : l’activation de l’option ci-dessus peut vider votre batterie plus rapidement que d’habitude</string>
 	<string name="bgColour">Sélecteur de couleur d’arrière-plan du widget</string>
 	<string name="close">Fermer</string>
+	<string name="config_link_confirm">Charger les paramètres de la station depuis ce lien ?\n\n%1$s\n\nCela remplacera vos paramètres actuels.</string>
+	<string name="config_link_invalid">Ce lien ne contient pas d\'URL de fichier de paramètres http:// ou https:// valide.</string>
 	<string name="custom2">Personnalisé</string>
 	<string name="custom_setting">Couleurs personnalisées</string>
 	<string name="custom_url">Facultatif : URL personnalisée</string>

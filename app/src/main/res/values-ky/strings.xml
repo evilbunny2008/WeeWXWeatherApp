@@ -10,6 +10,8 @@
 	<string name="battery_warning">Эскертүү: Жогорудагы опцияны көздөгөн вариант батарейкаңызды адаттагыдан тезирээк тазалашы мүмкүн</string>
 	<string name="bgColour">Виджет фон түсү Пикер</string>
 	<string name="close">Жабуу</string>
+	<string name="config_link_confirm">Станциянын жөндөөлөрүн ушул шилтемеден жүктөйсүзбү?\n\n%1$s\n\nБул учурдагы жөндөөлөрүңүздү алмаштырат.</string>
+	<string name="config_link_invalid">Бул шилтемеде жарактуу http:// же https:// жөндөөлөр файлынын URL дареги жок.</string>
 	<string name="custom2">Ыңгайлаштырылган</string>
 	<string name="custom_setting">Өзгөчөлөштүрүлгөн түстөр</string>
 	<string name="custom_url">Кошумча: Ыңгайлаштырылган URL</string>

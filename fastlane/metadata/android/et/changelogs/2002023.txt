@@ -1,0 +1,1 @@
+• Ilmasaidid saavad nüüd pakkuda linki weewx://config?url=…, mis seadistab rakenduse pärast kinnitamist ühe puudutusega

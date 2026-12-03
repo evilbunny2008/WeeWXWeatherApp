@@ -10,6 +10,8 @@
 	<string name="battery_warning">警告: 上記のオプションを有効にすると、バッテリーの消耗が通常より早くなる可能性があります</string>
 	<string name="bgColour">ウィジェットの背景カラーピッカー</string>
 	<string name="close">閉じる</string>
+	<string name="config_link_confirm">このリンクから観測所の設定を読み込みますか？\n\n%1$s\n\n現在の設定は置き換えられます。</string>
+	<string name="config_link_invalid">このリンクには有効な http:// または https:// の設定ファイル URL が含まれていません。</string>
 	<string name="custom2">カスタム</string>
 	<string name="custom_setting">カスタムカラー</string>
 	<string name="custom_url">オプション: カスタム URL</string>

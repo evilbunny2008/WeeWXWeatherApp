@@ -10,6 +10,8 @@
 	<string name="battery_warning">ਚੇਤਾਵਨੀ: ਉਪਰੋਕਤ ਵਿਕਲਪ ਨੂੰ ਸਮਰੱਥ ਕਰਨ ਨਾਲ ਤੁਹਾਡੀ ਬੈਟਰੀ ਆਮ ਨਾਲੋਂ ਤੇਜ਼ੀ ਨਾਲ ਖਤਮ ਹੋ ਸਕਦੀ ਹੈ</string>
 	<string name="bgColour">ਵਿਜੇਟ ਬੈਕਗ੍ਰਾਊਂਡ ਰੰਗ ਚੋਣਕਾਰ</string>
 	<string name="close">ਬੰਦ ਕਰੋ</string>
+	<string name="config_link_confirm">ਕੀ ਇਸ ਲਿੰਕ ਤੋਂ ਸਟੇਸ਼ਨ ਸੈਟਿੰਗਾਂ ਲੋਡ ਕਰਨੀਆਂ ਹਨ?\n\n%1$s\n\nਇਹ ਤੁਹਾਡੀਆਂ ਮੌਜੂਦਾ ਸੈਟਿੰਗਾਂ ਨੂੰ ਬਦਲ ਦੇਵੇਗਾ।</string>
+	<string name="config_link_invalid">ਇਸ ਲਿੰਕ ਵਿੱਚ ਕੋਈ ਵੈਧ http:// ਜਾਂ https:// ਸੈਟਿੰਗ ਫ਼ਾਈਲ URL ਨਹੀਂ ਹੈ।</string>
 	<string name="custom2">ਕਸਟਮ</string>
 	<string name="custom_setting">ਕਸਟਮ ਰੰਗ</string>
 	<string name="custom_url">ਵਿਕਲਪਿਕ: ਕਸਟਮ URL</string>

@@ -10,6 +10,8 @@
 	<string name="battery_warning">எச்சரிக்கை: மேலே உள்ள விருப்பத்தை இயக்குவது உங்கள் பேட்டரி வழக்கத்தை விட வேகமாக வெளியேறக்கூடும்</string>
 	<string name="bgColour">விட்ஜெட் பின்னணி வண்ணத் தேர்வி</string>
 	<string name="close">மூடு</string>
+	<string name="config_link_confirm">இந்த இணைப்பிலிருந்து நிலைய அமைப்புகளை ஏற்றவா?\n\n%1$s\n\nஇது உங்கள் தற்போதைய அமைப்புகளை மாற்றும்.</string>
+	<string name="config_link_invalid">இந்த இணைப்பில் சரியான http:// அல்லது https:// அமைப்புக் கோப்பு URL இல்லை.</string>
 	<string name="custom2">தனிப்பயன்</string>
 	<string name="custom_setting">விருப்ப நிறங்கள்</string>
 	<string name="custom_url">விருப்பத்தேர்வு: தனிப்பயன் URL</string>
