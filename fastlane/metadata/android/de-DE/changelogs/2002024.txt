@@ -1,0 +1,1 @@
+• Rahmen behoben, der nach dem Speichern der Einstellungen um den Bildschirm herum erschien

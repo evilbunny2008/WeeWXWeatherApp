@@ -1,0 +1,1 @@
+• Đã sửa lỗi viền xuất hiện quanh màn hình sau khi lưu cài đặt

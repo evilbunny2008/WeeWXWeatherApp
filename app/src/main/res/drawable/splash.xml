@@ -1,5 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
-<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+<!-- MainActivity uses this as the window background when reloading after saving the settings,
+     and a window pads its content by its background's padding. Left to itself the layer-list
+     reports the launcher icon's 20% inset as its padding, which put a border around the app -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android"
+	android:paddingLeft="0dp"
+	android:paddingTop="0dp"
+	android:paddingRight="0dp"
+	android:paddingBottom="0dp">
 	<item android:drawable="@color/MyAppNavBarColour"/>
 	<item android:gravity="center" android:width="192dp" android:height="192dp">
 		<shape android:shape="oval">

@@ -1,0 +1,1 @@
+• Ispravljen rub koji se pojavljivao oko zaslona nakon spremanja postavki

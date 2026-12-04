@@ -1,0 +1,1 @@
+• Corrigido um contorno que aparecia à volta do ecrã depois de guardar as definições

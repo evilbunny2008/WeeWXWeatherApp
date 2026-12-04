@@ -1,0 +1,1 @@
+• Javítva a keret, amely a beállítások mentése után megjelent a képernyő körül

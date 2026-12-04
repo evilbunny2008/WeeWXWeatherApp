@@ -1,0 +1,1 @@
+• S'ha corregit una vora que apareixia al voltant de la pantalla després de desar la configuració

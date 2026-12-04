@@ -1,0 +1,1 @@
+• Corrigida uma borda que aparecia ao redor da tela após salvar as configurações

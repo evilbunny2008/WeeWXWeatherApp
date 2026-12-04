@@ -1,0 +1,1 @@
+• Opraven okraj, který se objevoval kolem obrazovky po uložení nastavení

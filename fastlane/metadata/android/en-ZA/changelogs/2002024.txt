@@ -1,0 +1,1 @@
+• Fixed a border appearing around the screen after saving the settings

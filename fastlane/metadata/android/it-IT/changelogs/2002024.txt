@@ -1,0 +1,1 @@
+• Corretto un bordo che compariva intorno allo schermo dopo aver salvato le impostazioni

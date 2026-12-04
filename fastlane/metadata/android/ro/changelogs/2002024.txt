@@ -1,0 +1,1 @@
+• A fost remediat un chenar care apărea în jurul ecranului după salvarea setărilor

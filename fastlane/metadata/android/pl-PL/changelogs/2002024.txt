@@ -1,0 +1,1 @@
+• Naprawiono ramkę pojawiającą się wokół ekranu po zapisaniu ustawień
