@@ -35,8 +35,8 @@ android {
 		applicationId = "com.odiousapps.weewxweather"
 		minSdk = 30
 		targetSdk = 37
-		versionName = "2.2.25"
-		versionCode = 2002025
+		versionName = "2.3.0"
+		versionCode = 2003000
 	}
 
 	// Generates android:localeConfig from the values-*/ folders, so
