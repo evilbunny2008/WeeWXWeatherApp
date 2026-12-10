@@ -3004,7 +3004,11 @@ public class MainActivity extends FragmentActivity
 
 			LogMessage("Here4!");
 
+			if(KeyValue.bomTextAACs != null && is_blank(KeyValue.bomTextAACs))
+				KeyValue.bomTextAACs = null;
+
 			KeyValue.putVar("bomLocation", KeyValue.bomLocation);
+			KeyValue.putVar("bomTextAACs", KeyValue.bomTextAACs);
 
 			KeyValue.putVar("SETTINGS_URL", uiSettingsURL);
 			KeyValue.putVar(WeeWXApp.UPDATE_FREQUENCY, UpdateFrequency);

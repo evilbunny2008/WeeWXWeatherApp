@@ -54,6 +54,7 @@ class KeyValue
 
 	static String countyName = null;
 	static String bomLocation = null;
+	static String bomTextAACs = null;
 
 	static boolean hasNotificationPerm = false;
 

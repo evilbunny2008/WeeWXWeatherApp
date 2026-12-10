@@ -63,6 +63,7 @@ import java.util.Calendar;
 import java.util.Collection;
 import java.util.Collections;
 import java.util.Date;
+import java.util.HashMap;
 import java.util.HashSet;
 import java.util.Iterator;
 import java.util.List;
@@ -1200,7 +1201,8 @@ class WeeWXAppCommon
 					if(fc == null || !fc.has("x") || !fc.has("y"))
 						continue;
 
-					if(best == null)
+					// Weather stations also turn up, prefer actual places
+					if(best == null || (!"place".equals(best.optString("type")) && "place".equals(c.optString("type"))))
 						best = c;
 
 					// Prefer an exact match on "name state" or just "name"
@@ -1223,8 +1225,84 @@ class WeeWXAppCommon
 
 		JSONObject fc = best.optJSONObject("gridcells").optJSONObject("forecast");
 		KeyValue.bomLocation = best.optString("name") + ", " + best.optString("state");
+		KeyValue.bomTextAACs = lookupBoMTextAACs(best.optString("id"));
 
 		return fc.optInt("x") + "/" + fc.optInt("y");
+	}
+
+	// Gets the area codes BoM's text forecasts are issued for, from most to least local.
+	// Returns them comma separated, or null if there are none or the lookup failed.
+	private static String lookupBoMTextAACs(String placeId)
+	{
+		if(is_blank(placeId))
+			return null;
+
+		try
+		{
+			String text = downloadString(BOM_API + "locations/places/details/place/" + placeId);
+			JSONObject place = new JSONObject(text).optJSONObject("place");
+			JSONObject lh = place == null ? null : place.optJSONObject("location_hierarchy");
+			if(lh == null)
+				return null;
+
+			List<String> aacs = new ArrayList<>();
+			for(String key : new String[]{"locality_fcst", "precis_fcst", "public_district"})
+			{
+				JSONObject area = lh.optJSONObject(key);
+				String aac = area == null || area.isNull("aac") ? "" : area.optString("aac").strip();
+				if(!aac.isEmpty() && !aacs.contains(aac))
+					aacs.add(aac);
+			}
+
+			LogMessage("lookupBoMTextAACs(): " + aacs);
+
+			return aacs.isEmpty() ? null : String.join(",", aacs);
+		} catch(Exception e) {
+			LogMessage("lookupBoMTextAACs(): Failed to get text forecast areas: " + e, KeyValue.w);
+			return null;
+		}
+	}
+
+	// Downloads BoM's text forecasts, keyed by the date_utc timestamp of each day
+	private static Map<Long, String> getBoMTexts()
+	{
+		Map<Long, String> texts = new HashMap<>();
+		if(is_blank(KeyValue.bomTextAACs))
+			return texts;
+
+		try
+		{
+			StringBuilder url = new StringBuilder(BOM_API + "forecasts/texts?");
+			for(String aac : KeyValue.bomTextAACs.split(","))
+				url.append("aac=").append(URLEncoder.encode(aac.strip(), "UTF-8")).append("&");
+			url.append("timezone=").append(URLEncoder.encode(TimeZone.getDefault().getID(), "UTF-8"));
+
+			JSONArray daily = new JSONObject(downloadString(url.toString())).getJSONObject("fcst").getJSONArray("daily");
+			for(int i = 0; i < daily.length(); i++)
+			{
+				JSONObject entry = daily.getJSONObject(i);
+				JSONObject surfAir = bomSurfAir(entry);
+				JSONObject weather = surfAir == null ? null : surfAir.optJSONObject("weather");
+				long ts = parseBoMTime(entry.optString("date_utc"));
+				if(weather == null || ts <= 0)
+					continue;
+
+				// Most detailed and most local first
+				for(String key : new String[]{"locality_text", "metropolitan_text", "public_district_text",
+											  "precis_text", "region_text"})
+				{
+					if(!weather.isNull(key) && !is_blank(weather.optString(key)))
+					{
+						texts.put(ts, weather.optString(key).strip());
+						break;
+					}
+				}
+			}
+		} catch(Exception e) {
+			LogMessage("getBoMTexts(): Failed to get BoM text forecasts: " + e, KeyValue.w);
+		}
+
+		return texts;
 	}
 
 	// The BoM API requires a timezone, keep it in step with the device's current timezone
@@ -1498,6 +1576,8 @@ class WeeWXAppCommon
 			JSONObject jobj = new JSONObject(data);
 			timestamp = parseBoMIssueTime(jobj, updateCTime);
 
+			Map<Long, String> texts = getBoMTexts();
+
 			JSONArray mydays = jobj.getJSONObject("fcst").getJSONArray("daily");
 			for(int i = 0; i < mydays.length(); i++)
 			{
@@ -1518,6 +1598,8 @@ class WeeWXAppCommon
 
 				if(surfAir.has("temp_min_cel") && !surfAir.isNull("temp_min_cel"))
 					day.min = bomTemp(surfAir.optDouble("temp_min_cel"), metric);
+
+				day.text = texts.get(day.timestamp);
 
 				addBoMRain(day, surfAir.optJSONObject("precip"), "any_probability_percent", metric && !rainInInches);
 
