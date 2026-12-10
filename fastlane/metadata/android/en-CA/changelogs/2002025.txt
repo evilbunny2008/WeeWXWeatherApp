@@ -1,0 +1,1 @@
+• Updated BoM forecasts to the Bureau's new API. Set your forecast location as a place name and state, eg Delungra NSW

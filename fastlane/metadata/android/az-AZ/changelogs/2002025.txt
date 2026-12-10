@@ -1,0 +1,1 @@
+• BoM proqnozları Bürounun yeni API-sinə yeniləndi. Proqnoz yerini yer adı və ştat kimi təyin edin, məs. Delungra NSW

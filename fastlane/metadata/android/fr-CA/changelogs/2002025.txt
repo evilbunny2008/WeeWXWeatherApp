@@ -1,0 +1,1 @@
+• Prévisions BoM mises à jour vers la nouvelle API du Bureau. Indiquez le lieu sous la forme nom du lieu et État, par ex. Delungra NSW

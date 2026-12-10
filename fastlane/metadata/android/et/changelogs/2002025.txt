@@ -1,0 +1,1 @@
+• BoM-i prognoosid uuendati Büroo uuele API-le. Määra prognoosi asukoht kohanime ja osariigina, nt Delungra NSW

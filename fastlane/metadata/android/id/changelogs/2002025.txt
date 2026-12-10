@@ -1,0 +1,1 @@
+• Prakiraan BoM diperbarui ke API baru Biro. Atur lokasi prakiraan sebagai nama tempat dan negara bagian, mis. Delungra NSW

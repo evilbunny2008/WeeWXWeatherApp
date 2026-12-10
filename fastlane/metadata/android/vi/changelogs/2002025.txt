@@ -1,0 +1,1 @@
+• Đã cập nhật dự báo BoM sang API mới của Cục. Đặt vị trí dự báo theo tên địa danh và bang, ví dụ Delungra NSW

@@ -1,0 +1,1 @@
+• BoM-prognoser uppdaterade till byråns nya API. Ange prognosplatsen som ortnamn och delstat, t.ex. Delungra NSW

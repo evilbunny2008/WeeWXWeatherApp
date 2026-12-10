@@ -1,0 +1,1 @@
+• Pronósticos de BoM actualizados a la nueva API de la Oficina. Indica la ubicación como nombre del lugar y estado, p. ej. Delungra NSW

@@ -1,0 +1,1 @@
+• Predpovede BoM aktualizované na nové API úradu. Zadajte miesto predpovede ako názov miesta a štát, napr. Delungra NSW

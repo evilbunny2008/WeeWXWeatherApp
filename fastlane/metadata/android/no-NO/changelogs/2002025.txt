@@ -1,0 +1,1 @@
+• BoM-varsler oppdatert til Byråets nye API. Angi varslingsstedet som stedsnavn og delstat, f.eks. Delungra NSW

@@ -574,7 +574,6 @@ public class WeeWXApp extends Application
 
 		KeyValue.countyName = (String)KeyValue.readVar("CountyName", "");
 		KeyValue.bomLocation = (String)KeyValue.readVar("bomLocation", "");
-		KeyValue.bomGeohash = (String)KeyValue.readVar("bomGeohash", "");
 
 		sdf2  = AppDateFormats.display(instance, "EEEEd");
 		sdf3  = AppDateFormats.display(instance, "jmmdMMMMyyyy");

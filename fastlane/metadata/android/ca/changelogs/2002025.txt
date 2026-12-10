@@ -1,0 +1,1 @@
+• Previsions de la BoM actualitzades a la nova API de l'Oficina. Indiqueu la ubicació com a nom del lloc i estat, p. ex. Delungra NSW

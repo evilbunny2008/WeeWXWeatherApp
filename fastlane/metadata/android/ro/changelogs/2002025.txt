@@ -1,0 +1,1 @@
+• Prognozele BoM au fost actualizate la noul API al Biroului. Setați locația ca nume de localitate și stat, de ex. Delungra NSW

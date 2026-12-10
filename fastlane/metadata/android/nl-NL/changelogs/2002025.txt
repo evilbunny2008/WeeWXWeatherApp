@@ -1,0 +1,1 @@
+• BoM-voorspellingen bijgewerkt naar de nieuwe API van het Bureau. Stel de locatie in als plaatsnaam en staat, bijv. Delungra NSW

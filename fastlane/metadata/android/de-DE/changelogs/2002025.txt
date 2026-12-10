@@ -1,0 +1,1 @@
+• BoM-Vorhersagen auf die neue API des Bureaus umgestellt. Vorhersageort als Ortsname und Bundesstaat angeben, z. B. Delungra NSW

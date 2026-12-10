@@ -1,0 +1,1 @@
+• Ramalan BoM dikemas kini ke API baharu Biro. Tetapkan lokasi ramalan sebagai nama tempat dan negeri, cth. Delungra NSW

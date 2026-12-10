@@ -1,0 +1,1 @@
+• BoM tahminleri Büro'nun yeni API'sine güncellendi. Tahmin konumunu yer adı ve eyalet olarak girin, örn. Delungra NSW

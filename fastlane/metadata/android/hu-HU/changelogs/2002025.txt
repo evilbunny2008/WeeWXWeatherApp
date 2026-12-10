@@ -1,0 +1,1 @@
+• A BoM előrejelzések átálltak az Iroda új API-jára. Az előrejelzés helyét helynévként és államként adja meg, pl. Delungra NSW

@@ -1,0 +1,1 @@
+• Parashikimet e BoM u përditësuan në API-në e re të Byrosë. Vendosni vendndodhjen si emër vendi dhe shtet, p.sh. Delungra NSW

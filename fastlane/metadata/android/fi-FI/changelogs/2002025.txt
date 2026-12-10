@@ -1,0 +1,1 @@
+• BoM-ennusteet päivitetty viraston uuteen API:in. Anna ennustepaikka paikan nimenä ja osavaltiona, esim. Delungra NSW

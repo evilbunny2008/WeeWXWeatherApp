@@ -1,0 +1,1 @@
+• BoM-prognoser opdateret til Bureauets nye API. Angiv prognoseplaceringen som stednavn og stat, f.eks. Delungra NSW

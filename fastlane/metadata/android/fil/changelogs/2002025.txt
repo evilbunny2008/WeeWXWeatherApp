@@ -1,0 +1,1 @@
+• Na-update ang mga forecast ng BoM sa bagong API ng Bureau. Itakda ang lokasyon bilang pangalan ng lugar at estado, hal. Delungra NSW

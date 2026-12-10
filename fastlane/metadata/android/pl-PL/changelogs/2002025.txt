@@ -1,0 +1,1 @@
+• Prognozy BoM zaktualizowane do nowego API Biura. Ustaw lokalizację jako nazwę miejscowości i stan, np. Delungra NSW

@@ -52,6 +52,8 @@ import java.io.StringReader;
 import java.math.BigDecimal;
 import java.math.RoundingMode;
 
+import java.net.URLEncoder;
+
 import java.nio.charset.StandardCharsets;
 
 import java.text.SimpleDateFormat;
@@ -1063,7 +1065,7 @@ class WeeWXAppCommon
 
 		if(r1 == null)
 		{
-			String url2 = url.replace("/hourly", "/daily");
+			String url2 = url.replace("/1hourly/", "/daily/");
 
 			String fcdata = "";
 			if(!is_blank(url2) && !url2.equals(url))
@@ -1091,8 +1093,22 @@ class WeeWXAppCommon
 		Calendar cal = Calendar.getInstance();
 		Calendar today = Calendar.getInstance();
 
+		// The 1hourly feed has no icons or rain, they only come in the 3hourly feed
+		String data3h = "";
+		String url3 = url.replace("/1hourly/", "/3hourly/");
+		if(!url3.equals(url))
+		{
+			LogMessage("processBoM3(): Getting BoM 3hourly");
+			try
+			{
+				data3h = downloadString(url3);
+			} catch(Exception e) {
+				LogMessage("processBoM3(): Failed to get BoM 3hourly: " + e, KeyValue.w);
+			}
+		}
+
 		LogMessage("processBoM3(): Processing BoM hourly");
-		Result r2 = processBoM3Hourly(data);
+		Result r2 = processBoM3Hourly(data, data3h);
 
 		if(r1 == null || r1.days.isEmpty())
 			return r2;
@@ -1155,44 +1171,98 @@ class WeeWXAppCommon
 		return r2;
 	}
 
-	// Appends BoM's forecast rain amount and chance to day.text.
-	// Dry periods come through as min 0 and max null, nothing is added for those.
-	static void addBoMRain(Day day, JSONObject entry, boolean mmRain)
+	static final String BOM_API = "https://api.bom.gov.au/apikey/v1/";
+
+	// Looks up a place such as "Delungra NSW" and returns its forecast grid cell as "x/y".
+	// Also sets KeyValue.bomLocation to the place's name and state.
+	static String lookupBoMPlace(String place) throws IOException
 	{
-		JSONObject rain = entry.optJSONObject("rain");
-		if(rain == null)
+		place = place == null ? "" : place.strip().replaceAll("\\s+", " ");
+		if(place.isEmpty())
+			throw new IOException("No BoM place was set, it should be a place name and state, eg Delungra NSW");
+
+		String url = BOM_API + "locations/places/autocomplete?name=" +
+					 URLEncoder.encode(place, "UTF-8").replace("+", "%20") + "&limit=5";
+		String text = downloadString(url);
+		LogMessage("lookupBoMPlace(): text: " + text);
+
+		JSONObject best = null;
+		try
+		{
+			JSONArray candidates = new JSONObject(text).optJSONArray("candidates");
+			if(candidates != null)
+			{
+				for(int i = 0; i < candidates.length(); i++)
+				{
+					JSONObject c = candidates.getJSONObject(i);
+					JSONObject fc = c.optJSONObject("gridcells");
+					fc = fc == null ? null : fc.optJSONObject("forecast");
+					if(fc == null || !fc.has("x") || !fc.has("y"))
+						continue;
+
+					if(best == null)
+						best = c;
+
+					// Prefer an exact match on "name state" or just "name"
+					String name = c.optString("name");
+					String full = name + " " + c.optString("state");
+					if(place.equalsIgnoreCase(full) || place.equalsIgnoreCase(name))
+					{
+						best = c;
+						break;
+					}
+				}
+			}
+		} catch(JSONException e) {
+			throw new IOException("BoM returned an invalid response looking up '" + place + "'", e);
+		}
+
+		if(best == null)
+			throw new IOException("BoM couldn't find a place called '" + place +
+								  "', it should be a place name and state, eg Delungra NSW");
+
+		JSONObject fc = best.optJSONObject("gridcells").optJSONObject("forecast");
+		KeyValue.bomLocation = best.optString("name") + ", " + best.optString("state");
+
+		return fc.optInt("x") + "/" + fc.optInt("y");
+	}
+
+	// The BoM API requires a timezone, keep it in step with the device's current timezone
+	static String bomTimezone(String url)
+	{
+		if(url == null || !url.startsWith(BOM_API) || !url.contains("timezone="))
+			return url;
+
+		return url.replaceAll("timezone=[^&]*", "timezone=" + TimeZone.getDefault().getID());
+	}
+
+	// Appends BoM's forecast rain amount and chance to day.text.
+	// The amount shown is the 50% to 25% chance range, the same as the BoM website.
+	// Dry periods have nothing added.
+	static void addBoMRain(Day day, JSONObject precip, String chanceKey, boolean mmRain)
+	{
+		if(precip == null)
 			return;
 
-		JSONObject amount = rain.optJSONObject("amount");
-		if(amount != null && !amount.isNull("min"))
-		{
-			double minRain = amount.optDouble("min", 0);
-			double maxRain = amount.isNull("max") ? minRain : amount.optDouble("max", minRain);
-			if(maxRain <= 0)
-				return;
+		double minRain = precip.optDouble("exceeding_50percentchance_total_mm", 0);
+		double maxRain = precip.optDouble("exceeding_25percentchance_total_mm", minRain);
+		if(Double.isNaN(minRain))
+			minRain = 0;
+		if(Double.isNaN(maxRain))
+			maxRain = minRain;
 
-			day.minRain = formatBoMRain(minRain, mmRain);
-			day.maxRain = formatBoMRain(maxRain, mmRain);
-		}
-
-		String extraText = "";
-		if(!is_blank(day.minRain))
-		{
-			extraText = "Rain: " + day.minRain;
-			if(!day.maxRain.equals(day.minRain))
-				extraText += "-" + day.maxRain;
-		}
-
-		if(!rain.isNull("chance"))
-		{
-			if(!extraText.isEmpty())
-				extraText += ", ";
-
-			extraText += "Chance: " + rain.optInt("chance") + "%";
-		}
-
-		if(extraText.isEmpty())
+		if(maxRain <= 0)
 			return;
+
+		day.minRain = formatBoMRain(minRain, mmRain);
+		day.maxRain = formatBoMRain(maxRain, mmRain);
+
+		String extraText = "Rain: " + day.minRain;
+		if(!day.maxRain.equals(day.minRain))
+			extraText += "-" + day.maxRain;
+
+		if(!precip.isNull(chanceKey) && precip.has(chanceKey))
+			extraText += ", Chance: " + Math.round(precip.optDouble(chanceKey)) + "%";
 
 		if(is_blank(day.text))
 			day.text = extraText;
@@ -1208,10 +1278,96 @@ class WeeWXAppCommon
 		return String.format(Locale.ENGLISH, "%.2f", mm2in((float)mm)) + "in";
 	}
 
-	static Result processBoM3Hourly(String data)
+	private static long parseBoMTime(String time)
 	{
-		String missing = null;
+		if(is_blank(time))
+			return 0;
 
+		try
+		{
+			Date df = WeeWXApp.getInstance().sdf1.parse(time);
+			return df != null ? df.getTime() : 0;
+		} catch(Exception e) {
+			LogMessage("parseBoMTime(): Failed to parse '" + time + "': " + e, KeyValue.w);
+			return 0;
+		}
+	}
+
+	private static long parseBoMIssueTime(JSONObject jobj, boolean updateCTime)
+	{
+		JSONObject meta = jobj.optJSONObject("meta");
+		long timestamp = meta != null ? parseBoMTime(meta.optString("issue_time_utc")) : 0;
+
+		if(timestamp <= 0)
+			timestamp = System.currentTimeMillis();
+
+		if(updateCTime)
+			updateCacheTime(timestamp);
+
+		LogMessage("Last updated forecast: " + WeeWXApp.getInstance().sdf5.format(new Date(timestamp)));
+
+		return timestamp;
+	}
+
+	private static JSONObject bomSurfAir(JSONObject entry)
+	{
+		JSONObject atm = entry.optJSONObject("atm");
+		return atm == null ? null : atm.optJSONObject("surf_air");
+	}
+
+	private static String bomTemp(double celsius, boolean metric)
+	{
+		if(metric)
+			return Math.round(celsius) + "&deg;C";
+
+		return C2Fdeground((float)celsius);
+	}
+
+	// Maps BoM's numeric weather icon codes to the SVG icons in assets
+	private static String bomIcon(JSONObject surfAir)
+	{
+		JSONObject weather = surfAir == null ? null : surfAir.optJSONObject("weather");
+		if(weather == null || weather.isNull("icon_code") || !weather.has("icon_code"))
+			return null;
+
+		int code = (int)Math.round(weather.optDouble("icon_code"));
+		String name = switch(code)
+		{
+			case 1 -> "sunny";
+			case 2 -> "clear";
+			case 3 -> "partly_cloudy";
+			case 4 -> "cloudy";
+			case 6 -> "haze";
+			case 8 -> "light_rain";
+			case 9 -> "wind";
+			case 10 -> "fog";
+			case 11 -> "showers";
+			case 12 -> "rain";
+			case 13 -> "dust";
+			case 14 -> "frost";
+			case 15 -> "snow";
+			case 16 -> "storms";
+			case 17 -> "light_showers";
+			case 18 -> "heavy_showers";
+			case 19 -> "cyclone";
+			default -> "code_" + code;
+		};
+
+		String icon = "icons/bom/" + name + ".svg";
+		if(!is_blank(WeeWXApp.loadFileFromAssets(icon)))
+			return "file:///android_asset/" + icon;
+
+		LogMessage("Unable to locate SVG: " + icon, KeyValue.d);
+
+		uploadMissingIcon(Map.of(
+				"svgName", icon,
+				"svgURL", (String)KeyValue.readVar("FORECAST_URL", "")));
+
+		return null;
+	}
+
+	static Result processBoM3Hourly(String data, String data3h)
+	{
 		LogMessage("processBoM3Hourly(): Starting processBoM3Hourly()");
 
 		if(is_blank(data))
@@ -1219,8 +1375,6 @@ class WeeWXAppCommon
 			LogMessage("processBoM3Hourly(): data is blank, skipping...", true, KeyValue.w);
 			return null;
 		}
-
-		//LogMessage("data: " + data);
 
 		boolean metric = (boolean)KeyValue.readVar("metric", WeeWXApp.metric_default);
 		boolean rainInInches = (boolean)KeyValue.readVar("rainInInches", WeeWXApp.rain_in_inches_default);
@@ -1233,89 +1387,81 @@ class WeeWXAppCommon
 
 		try
 		{
-			JSONObject jobj = new JSONObject(data);
-
-			String tmp = jobj.getJSONObject("metadata").getString("issue_time");
-
-			Date df = WeeWXApp.getInstance().sdf1.parse(tmp);
-			if(df != null)
-				timestamp = df.getTime();
-
-			if(timestamp <= 0)
-				timestamp = System.currentTimeMillis();
-
-			if(timestamp > 0)
-				updateCacheTime(timestamp);
-
-			Date date = new Date(timestamp);
-			LogMessage("Last updated forecast: " + WeeWXApp.getInstance().sdf5.format(date));
-
-			JSONArray myhours = jobj.getJSONArray("data");
-			for(int i = 0; i < myhours.length(); i++)
+			// Collect the 3 hourly blocks for icons and rain
+			List<long[]> blockTimes = new ArrayList<>();
+			List<JSONObject> blocks = new ArrayList<>();
+			if(!is_blank(data3h))
 			{
-				Day day = new Day();
-
-				day.timestamp = 0;
-				df = WeeWXApp.getInstance().sdf1.parse(myhours.getJSONObject(i).getString("time"));
-				if(df != null)
-					day.timestamp = df.getTime();
-
-				if(metric)
+				try
 				{
-					try
+					JSONArray fcst3 = new JSONObject(data3h).getJSONArray("fcst");
+					for(int i = 0; i < fcst3.length(); i++)
 					{
-						day.max = myhours.getJSONObject(i).getInt("temp") + "&deg;C";
-					} catch(Exception ignored) {}
+						JSONArray hrs = fcst3.getJSONObject(i).optJSONArray("3hourly");
+						if(hrs == null)
+							continue;
 
-					try
-					{
-						day.min = "AT: " + myhours.getJSONObject(i).getInt("temp_feels_like") + "&deg;C";
-					} catch(Exception ignored) {}
-				} else {
-					try
-					{
-						day.max = C2Fdeground(myhours.getJSONObject(i).getInt("temp"));
-					} catch(Exception ignored) {}
-
-					try
-					{
-						day.min = "AT: " + C2Fdeground(myhours.getJSONObject(i).getInt("temp_feels_like"));
-					} catch(Exception ignored) {}
-				}
-
-				addBoMRain(day, myhours.getJSONObject(i), metric && !rainInInches);
-
-				String fileName = bomlookup(myhours.getJSONObject(i).getString("icon_descriptor"));
-				if(!is_blank(fileName))
-				{
-					day.icon = "icons/bom/" + fileName + ".svg";
-					if(!day.icon.equals("icons/bom/null.svg"))
-					{
-						String content = WeeWXApp.loadFileFromAssets(day.icon);
-						if(!is_blank(content))
+						for(int j = 0; j < hrs.length(); j++)
 						{
-							missing = null;
-							day.icon = "file:///android_asset/" + day.icon;
-						} else {
-							missing = day.icon;
-							day.icon = null;
+							JSONObject block = hrs.getJSONObject(j);
+							long start = parseBoMTime(block.optString("start_time_utc"));
+							long end = parseBoMTime(block.optString("end_time_utc"));
+							if(start > 0 && end > start)
+							{
+								blockTimes.add(new long[]{start, end});
+								blocks.add(block);
+							}
 						}
 					}
+				} catch(JSONException e) {
+					LogMessage("processBoM3Hourly(): Failed to parse 3hourly data: " + e, KeyValue.w);
 				}
+			}
 
-				if(missing != null && !missing.equals("icons/bom/null.svg"))
+			JSONObject jobj = new JSONObject(data);
+			timestamp = parseBoMIssueTime(jobj, true);
+
+			JSONArray fcst = jobj.getJSONArray("fcst");
+			for(int i = 0; i < fcst.length(); i++)
+			{
+				JSONArray hrs = fcst.getJSONObject(i).optJSONArray("1hourly");
+				if(hrs == null)
+					continue;
+
+				for(int j = 0; j < hrs.length(); j++)
 				{
-					String forecaseURL = (String)KeyValue.readVar("FORECAST_URL", "");
+					JSONObject hour = hrs.getJSONObject(j);
+					Day day = new Day();
+					day.timestamp = parseBoMTime(hour.optString("time_utc"));
+					if(day.timestamp <= 0)
+						continue;
 
-					LogMessage("Unable to locate SVG: " + missing, KeyValue.d);
+					JSONObject surfAir = bomSurfAir(hour);
+					if(surfAir != null)
+					{
+						if(surfAir.has("temp_cel") && !surfAir.isNull("temp_cel"))
+							day.max = bomTemp(surfAir.optDouble("temp_cel"), metric);
 
-					uploadMissingIcon(Map.of(
-							"svgName", missing,
-							"svgURL", forecaseURL)
-					);
+						if(surfAir.has("temp_apparent_cel") && !surfAir.isNull("temp_apparent_cel"))
+							day.min = "AT: " + bomTemp(surfAir.optDouble("temp_apparent_cel"), metric);
+					}
+
+					for(int k = 0; k < blocks.size(); k++)
+					{
+						long[] t = blockTimes.get(k);
+						if(t[0] <= day.timestamp && day.timestamp < t[1])
+						{
+							JSONObject blockAir = bomSurfAir(blocks.get(k));
+							day.icon = bomIcon(blockAir);
+							if(blockAir != null)
+								addBoMRain(day, blockAir.optJSONObject("precip"),
+										"precip_any_probability_percent", metric && !rainInInches);
+							break;
+						}
+					}
+
+					days.add(day);
 				}
-
-				days.add(day);
 			}
 		} catch(Exception e) {
 			LogMessage(ERROR_E + e, KeyValue.e);
@@ -1332,8 +1478,6 @@ class WeeWXAppCommon
 
 	static Result processBoM3Daily(String data, boolean updateCTime)
 	{
-		String missing = null;
-
 		LogMessage("Starting processBoM3Daily()");
 
 		if(is_blank(data))
@@ -1341,8 +1485,6 @@ class WeeWXAppCommon
 			LogMessage("processBoM3Daily() data is blank, skipping...", true, KeyValue.w);
 			return null;
 		}
-
-		//LogMessage("data: " + data);
 
 		boolean metric = (boolean)KeyValue.readVar("metric", WeeWXApp.metric_default);
 		boolean rainInInches = (boolean)KeyValue.readVar("rainInInches", WeeWXApp.rain_in_inches_default);
@@ -1354,88 +1496,32 @@ class WeeWXAppCommon
 		try
 		{
 			JSONObject jobj = new JSONObject(data);
+			timestamp = parseBoMIssueTime(jobj, updateCTime);
 
-			//desc = jobj.getJSONObject("metadata").getString("forecast_region");
-			String tmp = jobj.getJSONObject("metadata").getString("issue_time");
-
-			Date df = WeeWXApp.getInstance().sdf1.parse(tmp);
-			if(df != null)
-				timestamp = df.getTime();
-
-			if(timestamp <= 0)
-				timestamp = System.currentTimeMillis();
-
-			if(timestamp > 0 && updateCTime)
-				updateCacheTime(timestamp);
-
-			Date date = new Date(timestamp);
-			LogMessage("Last updated forecast: " + WeeWXApp.getInstance().sdf5.format(date));
-
-			JSONArray mydays = jobj.getJSONArray("data");
+			JSONArray mydays = jobj.getJSONObject("fcst").getJSONArray("daily");
 			for(int i = 0; i < mydays.length(); i++)
 			{
+				JSONObject entry = mydays.getJSONObject(i);
 				Day day = new Day();
 
-				day.timestamp = 0;
-				df = WeeWXApp.getInstance().sdf1.parse(mydays.getJSONObject(i).getString("date"));
-				if(df != null)
-					day.timestamp = df.getTime();
+				// date_utc is local midnight expressed in UTC
+				day.timestamp = parseBoMTime(entry.optString("date_utc"));
+				if(day.timestamp <= 0)
+					continue;
 
-				if(metric)
-				{
-					try
-					{
-						day.max = mydays.getJSONObject(i).getInt("temp_max") + "&deg;C";
-					} catch(Exception ignored) {}
+				JSONObject surfAir = bomSurfAir(entry);
+				if(surfAir == null)
+					continue;
 
-					try
-					{
-						day.min = mydays.getJSONObject(i).getInt("temp_min") + "&deg;C";
-					} catch(Exception ignored) {}
-				} else {
-					try
-					{
-						day.max = C2Fdeground(mydays.getJSONObject(i).getInt("temp_max"));
-					} catch(Exception ignored) {}
+				if(surfAir.has("temp_max_cel") && !surfAir.isNull("temp_max_cel"))
+					day.max = bomTemp(surfAir.optDouble("temp_max_cel"), metric);
 
-					try
-					{
-						day.min = C2Fdeground(mydays.getJSONObject(i).getInt("temp_min"));
-					} catch(Exception ignored) {}
-				}
+				if(surfAir.has("temp_min_cel") && !surfAir.isNull("temp_min_cel"))
+					day.min = bomTemp(surfAir.optDouble("temp_min_cel"), metric);
 
-				if(!mydays.getJSONObject(i).isNull("extended_text"))
-					day.text = mydays.getJSONObject(i).getString("extended_text");
+				addBoMRain(day, surfAir.optJSONObject("precip"), "any_probability_percent", metric && !rainInInches);
 
-				addBoMRain(day, mydays.getJSONObject(i), metric && !rainInInches);
-
-				String fileName = bomlookup(mydays.getJSONObject(i).getString("icon_descriptor"));
-				if(!is_blank(fileName))
-				{
-					day.icon = "icons/bom/" + fileName + ".svg";
-
-					String content = WeeWXApp.loadFileFromAssets(day.icon);
-					if(!is_blank(content))
-					{
-						missing = null;
-						day.icon = "file:///android_asset/" + day.icon;
-					} else {
-						missing = day.icon;
-						day.icon = null;
-					}
-				}
-
-				if(missing != null)
-				{
-					String forecaseURL = (String)KeyValue.readVar("FORECAST_URL", "");
-
-					LogMessage("Unable to locate SVG: " + missing, KeyValue.d);
-
-					uploadMissingIcon(Map.of(
-							"svgName", missing,
-							"svgURL", forecaseURL)
-					);
-				}
+				day.icon = bomIcon(surfAir);
 
 				if(!is_blank(day.icon))
 					days.add(day);
@@ -1451,27 +1537,6 @@ class WeeWXAppCommon
 		}
 
 		return new Result(days, desc, timestamp, true);
-	}
-
-	private static String bomlookup(String icon)
-	{
-		icon = icon.replace("-", "_");
-
-		return switch(icon)
-		{
-			case "dusty" -> "dust";
-			case "hazy" -> "haze";
-			case "light_shower" -> "light_showers";
-			case "mostly_sunny" -> "partly_cloudy";
-			case "shower" -> "showers";
-			case "storm" -> "storms";
-			case "windy" -> "wind";
-			default -> icon;
-		};
-
-//		LogMessage("BoM Old Icon: " + icon, KeyValue.d);
-//		LogMessage("BoM New Icon: " + newicon, KeyValue.d);
-//		return newicon;
 	}
 
 	static Result processMET(String data)
@@ -3754,7 +3819,7 @@ class WeeWXAppCommon
 
 			if(doForecast)
 			{
-				forecastURL = (String)KeyValue.readVar("FORECAST_URL", "");
+				forecastURL = bomTimezone((String)KeyValue.readVar("FORECAST_URL", ""));
 				if(is_valid_url(forecastURL))
 				{
 					idtype.add(3);

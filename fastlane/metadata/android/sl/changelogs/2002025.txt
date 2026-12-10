@@ -1,0 +1,1 @@
+• Napovedi BoM posodobljene na novi API urada. Lokacijo nastavite kot ime kraja in zvezno državo, npr. Delungra NSW

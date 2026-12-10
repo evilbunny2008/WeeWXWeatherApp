@@ -1,0 +1,1 @@
+• BoM prognozės atnaujintos į naują Biuro API. Nurodykite vietą kaip vietovės pavadinimą ir valstiją, pvz., Delungra NSW

@@ -60,6 +60,7 @@ import java.util.Collections;
 import java.util.Iterator;
 import java.util.List;
 import java.util.Locale;
+import java.util.TimeZone;
 import java.util.Map;
 import java.util.Objects;
 import java.util.UUID;
@@ -2462,9 +2463,6 @@ public class MainActivity extends FragmentActivity
 				{
 					forecastURL = forecastURL.strip();
 
-					if(forecastURL.length() > 6)
-						forecastURL = forecastURL.substring(0, 6);
-
 					if(UpdateInterval > 0)
 						fctype = "bom3hourly";
 					else
@@ -2679,37 +2677,14 @@ public class MainActivity extends FragmentActivity
 						LogMessage("processSettings() forecastURL: " + forecastURL);
 						LogMessage("processSettings() fctype: " + fctype);
 					}
-					case "bom3hourly" ->
+					case "bom3hourly", "bom3daily" ->
 					{
-						boolean needUpdate = is_blank(KeyValue.bomGeohash) || !KeyValue.bomGeohash.equals(forecastURL.strip())
-								|| is_blank(KeyValue.bomLocation);
-
-						if(needUpdate)
-						{
-							KeyValue.bomGeohash = forecastURL.strip();
-							String newurl = "https://api.weather.bom.gov.au/v1/locations/" + forecastURL.strip();
-							String text = WeeWXAppCommon.downloadString(newurl);
-							LogMessage("processSettings(): text: " + text);
-
-							JSONObject jobj = new JSONObject(text);
-							if(jobj.has("data"))
-							{
-								jobj = jobj.getJSONObject("data");
-								if(jobj.has("name") && jobj.has("state"))
-								{
-									KeyValue.bomLocation = jobj.getString("name") + ", " + jobj.getString("state");
-									LogMessage("processSettings() BoM Location: " + KeyValue.bomLocation);
-								}
-							}
-						}
-
-						forecastURL = "https://api.weather.bom.gov.au/v1/locations/" + forecastURL.strip() + "/forecasts/hourly";
-						LogMessage("processSettings() forecastURL: " + forecastURL);
-						LogMessage("processSettings() fctype: " + fctype);
-					}
-					case "bom3daily" ->
-					{
-						forecastURL = "https://api.weather.bom.gov.au/v1/locations/" + forecastURL.strip() + "/forecasts/daily";
+						// forecastURL is a place name and state, eg "Delungra NSW"
+						String grid = WeeWXAppCommon.lookupBoMPlace(forecastURL);
+						String type = fctype.equals("bom3hourly") ? "1hourly" : "daily";
+						forecastURL = WeeWXAppCommon.BOM_API + "forecasts/" + type + "/" + grid +
+									  "?timezone=" + TimeZone.getDefault().getID();
+						LogMessage("processSettings() BoM Location: " + KeyValue.bomLocation);
 						LogMessage("processSettings() forecastURL: " + forecastURL);
 						LogMessage("processSettings() fctype: " + fctype);
 					}
@@ -3027,13 +3002,9 @@ public class MainActivity extends FragmentActivity
 
 			LogMessage("Here3c!");
 
-			if(KeyValue.bomGeohash != null && is_blank(KeyValue.bomGeohash))
-				KeyValue.bomGeohash = null;
-
 			LogMessage("Here4!");
 
 			KeyValue.putVar("bomLocation", KeyValue.bomLocation);
-			KeyValue.putVar("bomGeohash", KeyValue.bomGeohash);
 
 			KeyValue.putVar("SETTINGS_URL", uiSettingsURL);
 			KeyValue.putVar(WeeWXApp.UPDATE_FREQUENCY, UpdateFrequency);

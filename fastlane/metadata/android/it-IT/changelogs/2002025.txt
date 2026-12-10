@@ -1,0 +1,1 @@
+• Previsioni BoM aggiornate alla nuova API del Bureau. Imposta la località come nome del luogo e stato, ad es. Delungra NSW

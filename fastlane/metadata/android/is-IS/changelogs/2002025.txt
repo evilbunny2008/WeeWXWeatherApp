@@ -1,0 +1,1 @@
+• BoM-spár uppfærðar í nýtt API skrifstofunnar. Tilgreindu staðsetningu sem staðarheiti og fylki, t.d. Delungra NSW

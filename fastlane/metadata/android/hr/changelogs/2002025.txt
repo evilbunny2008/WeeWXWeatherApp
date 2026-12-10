@@ -1,0 +1,1 @@
+• BoM prognoze ažurirane na novi API Ureda. Postavite lokaciju kao naziv mjesta i saveznu državu, npr. Delungra NSW
