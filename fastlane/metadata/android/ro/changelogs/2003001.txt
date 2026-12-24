@@ -1,0 +1,1 @@
+• Orele de răsărit și apus ale Lunii rămân goale în loc să afișeze 10:00+1 când WeeWX nu le furnizează

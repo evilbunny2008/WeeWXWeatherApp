@@ -1,0 +1,1 @@
+• Os horários de nascer e pôr da lua ficam em branco em vez de mostrar 10:00+1 quando o WeeWX não os fornece

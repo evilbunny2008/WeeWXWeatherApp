@@ -1,0 +1,1 @@
+• Las horas de salida y puesta de la luna se dejan en blanco en lugar de mostrar 10:00+1 cuando WeeWX no las proporciona

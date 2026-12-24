@@ -1,0 +1,1 @@
+• As horas de saída e posta da lúa déixanse en branco en lugar de amosar 10:00+1 cando WeeWX non as proporciona

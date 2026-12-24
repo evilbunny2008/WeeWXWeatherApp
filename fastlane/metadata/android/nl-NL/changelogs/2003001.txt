@@ -1,0 +1,1 @@
+• Maanopkomst- en ondergangstijden blijven leeg in plaats van 10:00+1 te tonen wanneer WeeWX ze niet levert

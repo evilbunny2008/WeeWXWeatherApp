@@ -1,0 +1,1 @@
+• Mēness lēkta un rieta laiki paliek tukši, nevis rāda 10:00+1, ja WeeWX tos nenodrošina

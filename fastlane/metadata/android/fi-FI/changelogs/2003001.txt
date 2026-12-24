@@ -1,0 +1,1 @@
+• Kuun nousu- ja laskuajat jätetään tyhjiksi 10:00+1:n sijaan, kun WeeWX ei toimita niitä

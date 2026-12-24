@@ -753,7 +753,8 @@ public class Weather extends Fragment implements View.OnClickListener, Refreshab
 				moon_set = moon_next_set;
 		}
 
-		tmpStr = getDateTimeStr(moon_rise, 4);
+		// 0 means the almanac values are missing, eg AggregatedValues is out of date or Skyfield isn't installed
+		tmpStr = moon_rise > 0 ? getDateTimeStr(moon_rise, 4) : "";
 		if(!is_blank(tmpStr))
 		{
 			sb.append("\t\t\t<div class='dataCellCurrent left'>")
@@ -767,7 +768,7 @@ public class Weather extends Fragment implements View.OnClickListener, Refreshab
 			sb.append(WeeWXApp.emptyField);
 		}
 
-		tmpStr = getDateTimeStr(moon_set, 4);
+		tmpStr = moon_set > 0 ? getDateTimeStr(moon_set, 4) : "";
 		if(!is_blank(tmpStr))
 		{
 			sb.append("\t\t\t<div class='dataCellCurrent right'>")

@@ -1,0 +1,1 @@
+• Moon rise and set times are left blank instead of showing 10:00+1 when WeeWX doesn't supply them

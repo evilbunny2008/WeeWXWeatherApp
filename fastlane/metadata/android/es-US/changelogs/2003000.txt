@@ -1,0 +1,1 @@
+• Las previsiones de BoM ahora muestran la previsión escrita de la Oficina para cada día, y la búsqueda de lugares prefiere localidades antes que estaciones meteorológicas

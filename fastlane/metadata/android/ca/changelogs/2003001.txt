@@ -1,0 +1,1 @@
+• Les hores de sortida i posta de la lluna es deixen en blanc en lloc de mostrar 10:00+1 quan WeeWX no les proporciona

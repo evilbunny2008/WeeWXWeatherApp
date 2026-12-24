@@ -1,0 +1,1 @@
+• Vremena izlaska i zalaska Mjeseca ostaju prazna umjesto prikaza 10:00+1 kada ih WeeWX ne dostavi

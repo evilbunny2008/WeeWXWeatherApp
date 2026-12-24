@@ -1,0 +1,1 @@
+• WeeWX sağlamadığında Ay doğuş ve batış saatleri 10:00+1 göstermek yerine boş bırakılır

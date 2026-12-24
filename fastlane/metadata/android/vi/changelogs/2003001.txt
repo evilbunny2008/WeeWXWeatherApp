@@ -1,0 +1,1 @@
+• Giờ trăng mọc và trăng lặn được để trống thay vì hiển thị 10:00+1 khi WeeWX không cung cấp

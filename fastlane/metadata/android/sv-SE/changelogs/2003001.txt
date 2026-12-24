@@ -1,0 +1,1 @@
+• Tider för månens upp- och nedgång lämnas tomma i stället för att visa 10:00+1 när WeeWX inte levererar dem

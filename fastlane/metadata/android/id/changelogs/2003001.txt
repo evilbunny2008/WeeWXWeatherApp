@@ -1,0 +1,1 @@
+• Waktu terbit dan terbenam bulan dibiarkan kosong alih-alih menampilkan 10:00+1 saat WeeWX tidak menyediakannya

@@ -1,0 +1,1 @@
+• A holdkelte és holdnyugta ideje üresen marad 10:00+1 helyett, ha a WeeWX nem adja meg

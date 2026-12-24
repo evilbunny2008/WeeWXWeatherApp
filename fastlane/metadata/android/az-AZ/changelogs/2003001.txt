@@ -1,0 +1,1 @@
+• WeeWX təqdim etmədikdə Ayın çıxma və batma vaxtları 10:00+1 göstərmək əvəzinə boş qalır

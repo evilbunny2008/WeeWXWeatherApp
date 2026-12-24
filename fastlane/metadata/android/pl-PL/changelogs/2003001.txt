@@ -1,0 +1,1 @@
+• Godziny wschodu i zachodu Księżyca pozostają puste zamiast pokazywać 10:00+1, gdy WeeWX ich nie dostarcza

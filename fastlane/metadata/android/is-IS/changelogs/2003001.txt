@@ -1,0 +1,1 @@
+• Tunglupprás og tunglsetur eru skilin eftir auð í stað þess að sýna 10:00+1 þegar WeeWX gefur þau ekki upp

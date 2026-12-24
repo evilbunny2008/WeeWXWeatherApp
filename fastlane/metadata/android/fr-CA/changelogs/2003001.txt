@@ -1,0 +1,1 @@
+• Les heures de lever et de coucher de la lune restent vides au lieu d'afficher 10:00+1 lorsque WeeWX ne les fournit pas

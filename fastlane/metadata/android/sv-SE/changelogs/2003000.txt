@@ -1,0 +1,1 @@
+• BoM-prognoser visar nu Byråns skrivna prognos för varje dag, och platssökning föredrar orter framför väderstationer

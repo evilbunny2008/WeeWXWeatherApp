@@ -1,0 +1,1 @@
+• Måneopgang og -nedgang efterlades tomme i stedet for at vise 10:00+1, når WeeWX ikke leverer dem

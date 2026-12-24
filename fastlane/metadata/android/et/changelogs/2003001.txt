@@ -1,0 +1,1 @@
+• Kuu tõusu- ja loojanguajad jäetakse tühjaks, selle asemel et näidata 10:00+1, kui WeeWX neid ei edasta

@@ -1,0 +1,1 @@
+• Časy východu a západu Měsíce zůstanou prázdné místo zobrazení 10:00+1, když je WeeWX neposkytuje

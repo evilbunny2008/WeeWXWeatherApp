@@ -1,0 +1,1 @@
+• BoM-prognoser viser nu Bureauets skrevne prognose for hver dag, og stedsøgning foretrækker byer frem for vejrstationer

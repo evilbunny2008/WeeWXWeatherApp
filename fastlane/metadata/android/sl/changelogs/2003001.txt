@@ -1,0 +1,1 @@
+• Časi vzhoda in zahoda Lune ostanejo prazni namesto prikaza 10:00+1, ko jih WeeWX ne posreduje

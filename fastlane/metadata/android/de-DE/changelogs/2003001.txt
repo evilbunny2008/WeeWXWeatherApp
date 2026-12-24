@@ -1,0 +1,1 @@
+• Mondauf- und -untergangszeiten bleiben leer statt 10:00+1 anzuzeigen, wenn WeeWX sie nicht liefert

@@ -1,0 +1,1 @@
+• Gli orari di sorgere e tramonto della luna restano vuoti invece di mostrare 10:00+1 quando WeeWX non li fornisce
