@@ -3,6 +3,8 @@ on:
     tags:
       - '*'
 
+permissions: {}
+
 jobs:
   swh-save:
     runs-on: ubuntu-latest
